@@ -1,8 +1,8 @@
 import { Question } from './types';
 
 export const APP_NAME = "Syntropic Agroforestry Exam";
-export const EXAM_VERSION = "2.1";
-export const BANK_DATE = "2026-11-11";
+export const EXAM_VERSION = "2.2";
+export const BANK_DATE = "2026-11-29";
 
 // Map an answer letter to an option index. Unknown letters stop the build instead of silently defaulting.
 const mapAnswer = (letter: string, id: number) => {
@@ -11,6 +11,7 @@ const mapAnswer = (letter: string, id: number) => {
   return i;
 };
 
+// Question bank v2.2 (2026-11-29): November 2026 pruning and teaching rules; strata, not layers.
 // Question bank v2 (2026-11-11): one question per fact, options of similar length,
 // plant facts aligned with PLANTDB. The correct answer is listed first ("A");
 // the app shuffles the options on every attempt (services/geminiService.ts).
@@ -61,7 +62,7 @@ const RAW_DATA = [
   },
   {
     "id": 5,
-    "question": "How does Syntropic philosophy reframe the presence of 'pests' and diseases on a farm?",
+    "question": "How does syntropic agroforestry reframe the presence of 'pests' and diseases on a farm?",
     "options": [
       "As a 'department of censorship' that signals imbalance or a management error.",
       "As random acts of aggression from nature that must always be suppressed with sprays.",
@@ -94,7 +95,7 @@ const RAW_DATA = [
   },
   {
     "id": 9,
-    "question": "What does the concept of the 'Macro-organism' imply for a syntropic farm?",
+    "question": "What does the concept of the 'Macro-organism' imply for a farm managed with syntropic agroforestry principles?",
     "options": [
       "The whole farm works as one living body in which each plant acts like an organ.",
       "The farm should be as large as possible, because only big farms are profitable.",
@@ -116,7 +117,7 @@ const RAW_DATA = [
   },
   {
     "id": 11,
-    "question": "Which of these is a key 'rule' for applying mulch in a syntropic system?",
+    "question": "Which of these is a key 'rule' for applying mulch in syntropic agroforestry?",
     "options": [
       "Woody material goes on the bottom, touching the soil; green material goes on top.",
       "Green, leafy material goes on the bottom; heavy wood is placed on top to hold it.",
@@ -178,7 +179,7 @@ const RAW_DATA = [
       "Pruning a tree so heavily, so often, that it can no longer grow back afterwards."
     ],
     "answer": "A",
-    "explanation": "Correct! Overpositioning is one of the few ways plants 'compete' in a syntropic system. We design our matrices to ensure every plant has its own unique niche in both space and time."
+    "explanation": "Correct! Overpositioning is one of the few ways plants 'compete' in a system designed with syntropic agroforestry principles. We design our matrices to ensure every plant has its own unique niche in both space and time."
   },
   {
     "id": 17,
@@ -193,11 +194,11 @@ const RAW_DATA = [
   },
   {
     "id": 18,
-    "question": "What is the function of C4 grasses in a syntropic system?",
+    "question": "What is the function of C4 grasses in syntropic agroforestry?",
     "options": [
       "They act as fast 'biomass engines' that capture carbon and produce mulch.",
       "They are grown mainly as a staple grain crop to feed the household all year.",
-      "They form a permanent canopy layer that shades the young fruit trees below."
+      "They form a permanent canopy that shades the young fruit trees below."
     ],
     "answer": "A",
     "explanation": "A vital piece of the puzzle! These grasses are incredibly efficient at photosynthesizing in full sun, allowing us to grow a massive amount of 'fertilizer' right on site. In Taiwan, the native 五節芒 (Miscanthus floridulus, wǔ jié máng) is preferred, because Napier grass and guinea grass are listed as invasive."
@@ -215,7 +216,7 @@ const RAW_DATA = [
   },
   {
     "id": 20,
-    "question": "What is a 'Nest' in Syntropic design?",
+    "question": "What is a 'Nest' in syntropic agroforestry design?",
     "options": [
       "A dense circular planting for establishing target trees in small or difficult spots.",
       "A small wooden house built for birds so that they help with pest control on the farm.",
@@ -226,36 +227,36 @@ const RAW_DATA = [
   },
   {
     "id": 21,
-    "question": "What is the primary difference between a conventional food forest and a Syntropic Agroforestry system according to the sources?",
+    "question": "What is the primary difference between a conventional food forest and a system designed with syntropic agroforestry principles according to the sources?",
     "options": [
-      "A food forest is a fixed picture; a syntropic system is a film that needs active work.",
-      "Food forests are for commercial production, while syntropic systems are for home gardens.",
-      "Syntropic systems never use trees at all, while food forests are made only of trees."
+      "A food forest is a fixed picture; syntropic agroforestry is a film that needs active work.",
+      "Food forests are for commercial production, while syntropic agroforestry is for home gardens.",
+      "Syntropic agroforestry never uses trees at all, while food forests are made only of trees."
     ],
     "answer": "A",
     "explanation": "In Syntropic Agroforestry, the farmer is an integral part of the system, acting as a disturbance agent to keep the forest evolving."
   },
   {
     "id": 23,
-    "question": "In a well-designed abundance system, what share of the 'Emergent' layer should ideally be occupied by canopy?",
+    "question": "In a well-designed abundance system, what share of the 'Emergent' stratum should ideally be occupied by canopy?",
     "options": [
       "About 20%",
       "About 50%",
       "At least 80%"
     ],
     "answer": "A",
-    "explanation": "The Emergent layer remains sparse to allow sufficient light to reach the High, Medium, and Low strata beneath."
+    "explanation": "The Emergent stratum remains sparse to allow sufficient light to reach the High, Medium, and Low strata beneath."
   },
   {
     "id": 24,
-    "question": "How do mycorrhizal fungi benefit the 'macro-organism' of a syntropic farm?",
+    "question": "How do mycorrhizal fungi benefit the 'macro-organism' of a farm managed with syntropic agroforestry principles?",
     "options": [
       "They form an underground network that trades nutrients and water for plant sugars.",
       "They compete with the trees for nitrogen and water, which makes the trees work harder.",
       "They form a protective barrier in the soil that keeps roots from growing too deep."
     ],
     "answer": "A",
-    "explanation": "Mycorrhizal fungi act like an 'underground internet,' connecting root systems and increasing the absorption zone of plants up to seven times."
+    "explanation": "Mycorrhizal fungi reach far beyond the roots and trade water and nutrients, above all phosphorus, for plant sugars (Smith & Read 2008, Mycorrhizal Symbiosis). Shared fungal networks can link the roots of several plants: Simard et al. 1997 traced carbon moving between trees through them (Nature 388: 579–582, https://doi.org/10.1038/41557). For the scientific debate, see Karst, Jones & Hoeksema 2023 (Nature Ecology & Evolution 7: 501–511, https://doi.org/10.1038/s41559-023-01986-1)."
   },
   {
     "id": 25,
@@ -314,14 +315,14 @@ const RAW_DATA = [
   },
   {
     "id": 36,
-    "question": "Why are deciduous species (trees that lose leaves) useful in a syntropic design?",
+    "question": "Why are deciduous species (trees that lose leaves) useful in syntropic agroforestry design?",
     "options": [
       "They let more light reach the understory in some seasons, stimulating lower strata.",
       "They are easier to cut down when they are dormant and have dropped their leaves.",
       "They always need less water than evergreen trees, so they suit dry, exposed sites better."
     ],
     "answer": "A",
-    "explanation": "Deciduous trees create a natural 'light window' for lower-level crops like coffee or ginger to receive a boost of energy during certain months."
+    "explanation": "Deciduous trees create a natural 'light window' for lower-strata crops like coffee or ginger to receive a boost of energy during certain months."
   },
   {
     "id": 37,
@@ -343,7 +344,7 @@ const RAW_DATA = [
       "At least 5 meters"
     ],
     "answer": "A",
-    "explanation": "Maintaining a vertical gap between layers ensures adequate airflow and light penetration, making the system more productive and easier to manage."
+    "explanation": "Maintaining a vertical gap between strata ensures adequate airflow and light penetration, making the system more productive and easier to manage."
   },
   {
     "id": 39,
@@ -424,14 +425,14 @@ const RAW_DATA = [
   },
   {
     "id": 64,
-    "question": "In the 'Liquid Carbon Pathway,' what percentage of a plant's manufactured sugars are typically sent into the soil to feed fungi?",
+    "question": "In Dr. Christine Jones's 'Liquid Carbon Pathway,' what share of a plant's manufactured sugars are typically sent into the soil to feed fungi?",
     "options": [
       "About 30–40%",
       "Less than 5%",
       "Exactly 100%"
     ],
     "answer": "A",
-    "explanation": "Excellent observation! It may seem like a lot, but plants 'invest' nearly half of their energy into the soil to feed their microbial partners, who in return bring back water and minerals the plant cannot reach alone."
+    "explanation": "In the liquid carbon pathway described by Dr. Christine Jones, plants send a large share of the sugars they make through their roots to mycorrhizal fungi and other microbes; about 30–40 % is a commonly cited figure. In return, the microbes bring back water and minerals the plant cannot reach alone."
   },
   {
     "id": 66,
@@ -468,7 +469,7 @@ const RAW_DATA = [
   },
   {
     "id": 71,
-    "question": "What is the 'Department of Censorship' in Syntropic theory?",
+    "question": "What is the 'Department of Censorship' in syntropic agroforestry?",
     "options": [
       "Pests and diseases that remove plants no longer useful to the system",
       "A government agency that sets limits on the size of farms in a region",
@@ -523,7 +524,7 @@ const RAW_DATA = [
   },
   {
     "id": 82,
-    "question": "What is the primary difference between 'layers' in permaculture and 'strata' in Syntropic farming?",
+    "question": "What is the primary difference between 'layers' in permaculture and 'strata' in syntropic agroforestry?",
     "options": [
       "Layers describe height; strata describe light requirements.",
       "Strata are used only in tropical climates, layers everywhere.",
@@ -534,7 +535,7 @@ const RAW_DATA = [
   },
   {
     "id": 84,
-    "question": "Why does a syntropic farmer use heavy pruning to manage support species?",
+    "question": "Why does a farmer working with syntropic agroforestry use heavy pruning to manage support species?",
     "options": [
       "To trigger a growth pulse and cycle organic matter into the soil",
       "To kill the trees so that they stop taking water from the crops",
@@ -545,7 +546,7 @@ const RAW_DATA = [
   },
   {
     "id": 88,
-    "question": "How does Syntropic philosophy describe the relationship between plants in a forest?",
+    "question": "How does Götsch's philosophy describe the relationship between plants in a forest?",
     "options": [
       "Unconditional love and cooperation",
       "Brutal competition for survival",
@@ -607,7 +608,7 @@ const RAW_DATA = [
       "Planting the target fruit trees"
     ],
     "answer": "A",
-    "explanation": "Because syntropic systems are complex, success starts with a well-thought-out design that considers the system's evolution over decades."
+    "explanation": "Because systems designed with syntropic agroforestry principles are complex, success starts with a well-thought-out design that considers the system's evolution over decades."
   },
   {
     "id": 100,
@@ -622,7 +623,7 @@ const RAW_DATA = [
   },
   {
     "id": 101,
-    "question": "Aside from timber, what is the main function of tall Emergent trees (such as eucalyptus or Taiwan acacia) in a syntropic system?",
+    "question": "Aside from timber, what is the main function of tall Emergent trees (such as eucalyptus or Taiwan acacia) in syntropic agroforestry?",
     "options": [
       "They condense humidity and pump water and energy through the system.",
       "They shade out all other plants so that weeding is no longer needed.",
@@ -640,7 +641,7 @@ const RAW_DATA = [
       "High (it needs about 60–80% of full sunlight)"
     ],
     "answer": "A",
-    "explanation": "Excellent! Coffee is naturally an understory plant (Low/Medium). Growing it in full sun stresses the plant; growing it under the shade of a Syntropic canopy keeps it healthy and productive."
+    "explanation": "Excellent! Coffee is naturally an understory plant (Low/Medium). Growing it in full sun stresses the plant; growing it under the shade of a stratified canopy keeps it healthy and productive."
   },
   {
     "id": 103,
@@ -699,7 +700,7 @@ const RAW_DATA = [
   },
   {
     "id": 108,
-    "question": "Why do we avoid 'Monoculture' even in the rows of a Syntropic system?",
+    "question": "Why do we avoid 'Monoculture' even within the tree rows?",
     "options": [
       "Monocultures exhaust specific nutrients and attract specific pests.",
       "Seeds for monoculture planting are too expensive to buy in bulk.",
@@ -732,7 +733,7 @@ const RAW_DATA = [
   },
   {
     "id": 111,
-    "question": "What is the ideal orientation for tree rows in a Syntropic system, if the slope allows?",
+    "question": "What is the ideal orientation for tree rows in syntropic agroforestry, if the slope allows?",
     "options": [
       "North–South",
       "East–West",
@@ -756,12 +757,12 @@ const RAW_DATA = [
     "id": 113,
     "question": "When harvesting a Banana bunch, how should the pseudostem be managed?",
     "options": [
-      "Cut it at the base and lay it as wet mulch around a neighboring tree.",
+      "Cut it, chop it into pieces and lay it as mulch around a neighbouring tree.",
       "Leave it standing until it rots, so that it can shade the soil below.",
       "Burn it in the row and spread the ash around the plants as fertilizer."
     ],
     "answer": "A",
-    "explanation": "Perfect! That stem is 90% water and nutrients. Laying it next to a demanding tree (like Cacao) acts as a slow-release irrigation and fertilizer pack."
+    "explanation": "That stem is mostly water and nutrients. Chopped and laid next to a demanding tree (like cacao), it works as slow-release moisture and fertiliser. Chopped pieces dry or rot quickly, so banana weevils cannot breed in whole stems."
   },
   {
     "id": 114,
@@ -787,14 +788,14 @@ const RAW_DATA = [
   },
   {
     "id": 116,
-    "question": "Why is 'Pollarding' (cutting off the top branches) used on support trees?",
+    "question": "Why is 'Pollarding' (cutting the crown back to a set height on the trunk) used on support trees?",
     "options": [
       "To keep the tree at a manageable height and produce pole wood.",
       "To kill the tree slowly, so its wood can be used later.",
       "To stop the roots from spreading sideways into the neighboring rows."
     ],
     "answer": "A",
-    "explanation": "Correct! Pollarding allows us to keep a large tree in the system without it shading everything out, while harvesting useful wood for construction or mulch."
+    "explanation": "Pollarding keeps a large tree in the system without it shading everything out, and gives wood for construction or mulch. It is one stage of a dynamic sequence (lift the canopy, pollard, coppice, remove): each stage repeats as often as the system needs, so healthy support trees keep working for many years."
   },
   {
     "id": 117,
@@ -811,9 +812,9 @@ const RAW_DATA = [
     "id": 118,
     "question": "How does Syntropic Agroforestry view 'Competition' for water?",
     "options": [
-      "With good stratification, roots lift and share water between the layers.",
+      "With good stratification, roots lift and share water between the strata.",
       "Plants always fight for water, so the strongest one takes all of it.",
-      "Water is not important in a syntropic system once mulch is applied."
+      "Water is not important in syntropic agroforestry once mulch is applied."
     ],
     "answer": "A",
     "explanation": "A paradigm shift! Deep-rooted trees pull water up and release it into the upper soil layers at night, actually watering the shallow-rooted vegetables."
@@ -842,7 +843,7 @@ const RAW_DATA = [
   },
   {
     "id": 121,
-    "question": "Why is eucalyptus sometimes used in syntropic systems, even where it is not native?",
+    "question": "Why is eucalyptus sometimes used in syntropic agroforestry, even where it is not native?",
     "options": [
       "It grows very fast and gives a lot of wood and biomass when pruned.",
       "It fixes more nitrogen from the air than any legume tree in the system.",
@@ -860,7 +861,7 @@ const RAW_DATA = [
       "Only after the tree has dropped all of its leaves in winter."
     ],
     "answer": "A",
-    "explanation": "Light is the trigger! As soon as the lower layers (like coffee or veggies) are shaded beyond their capacity, we must prune the upper layer to reopen the 'light window'."
+    "explanation": "Light is the trigger! As soon as the lower strata (like coffee or vegetables) are shaded beyond their capacity, we prune the upper stratum to reopen the 'light window'. A support tree moves on to the next stage of its pruning sequence (lift the canopy, pollard, coppice, remove) only when it takes too much space or shades out the other strata; until then, each stage can be repeated as often as needed."
   },
   {
     "id": 124,
@@ -915,7 +916,7 @@ const RAW_DATA = [
       "It makes the soil far too soft for young trees to anchor."
     ],
     "answer": "A",
-    "explanation": "Correct! We want a 'Living Soil'. Tilling tears up the fungal internet. We use roots and soil life to aerate the soil, not metal blades."
+    "explanation": "Correct! We want a 'Living Soil'. Tilling tears up the fungal internet. We use roots and soil life to aerate the soil, not metal blades. Where the soil is ploughed, living roots go in the same day."
   },
   {
     "id": 129,
@@ -930,11 +931,11 @@ const RAW_DATA = [
   },
   {
     "id": 130,
-    "question": "In which stratum does cacao (Theobroma cacao) grow best in a syntropic system?",
+    "question": "In which stratum does cacao (Theobroma cacao) grow best in syntropic agroforestry?",
     "options": [
       "Low, below the canopy, as it evolved in the rainforest understory",
       "Emergent, above all other trees, as it needs full sun to fruit",
-      "High, forming the main canopy layer above the other fruit trees"
+      "High, forming the main canopy above the other fruit trees"
     ],
     "answer": "A",
     "explanation": "Correct! Cacao evolved in the Amazon understory. In our Taiwan plant database it is a Low stratum tree, protected by taller canopy trees."
@@ -948,7 +949,7 @@ const RAW_DATA = [
       "It is a long-lived climax tree that needs deep shade to grow."
     ],
     "answer": "A",
-    "explanation": "Castor bean is a biomass champion: it establishes quickly, breaks compacted soil and gives the first heavy pruning material. But its seeds are highly toxic, and in Taiwan it is naturalized and spreads on its own. Use it with care and manage where it seeds."
+    "explanation": "Castor bean builds biomass fast: it establishes quickly, breaks compacted soil and gives the first heavy pruning material. But its seeds are highly toxic, and in Taiwan it is naturalized and spreads on its own. Use it with care and manage where it seeds."
   },
   {
     "id": 132,
@@ -970,7 +971,7 @@ const RAW_DATA = [
       "The dense layer of clay found just below the topsoil"
     ],
     "answer": "A",
-    "explanation": "The 'O' stands for Organic! In Syntropy, we are constantly building this 'O Horizon' with pruning material to mimic the forest floor."
+    "explanation": "The 'O' stands for Organic! In syntropic agroforestry, we keep building this 'O Horizon' with pruning material to mimic the forest floor."
   },
   {
     "id": 134,
@@ -992,7 +993,7 @@ const RAW_DATA = [
       "A single row of one crop, planted at the same spacing from end to end."
     ],
     "answer": "A",
-    "explanation": "Exactly. A consortium is a team. It might include Lettuce (Placenta/Low), Corn (Placenta/Emergent), and an Orange tree (Secondary/Medium) all in the same space."
+    "explanation": "A consortium is a group of species planted together that share one spot by occupying different strata and different time windows. Example: lettuce (Placenta, Low), maize (Placenta, Emergent) and an orange tree (Secondary, Medium) in the same bed."
   },
   {
     "id": 136,
@@ -1062,7 +1063,7 @@ const RAW_DATA = [
   },
   {
     "id": 142,
-    "question": "What happens if you do NOT prune a Syntropic system?",
+    "question": "What happens if a system designed with syntropic agroforestry principles is NOT pruned?",
     "options": [
       "It stagnates: photosynthesis slows and the system starts to oxidize.",
       "It turns into a wild, natural forest that produces even more fruit every year.",
@@ -1084,7 +1085,7 @@ const RAW_DATA = [
   },
   {
     "id": 144,
-    "question": "What is the Taiwan golden-rain tree (Koelreuteria henryi, 臺灣欒樹 táiwān luán shù) good for in a syntropic system?",
+    "question": "What is the Taiwan golden-rain tree (Koelreuteria henryi, 臺灣欒樹 táiwān luán shù) good for in syntropic agroforestry?",
     "options": [
       "A hardy endemic Secondary II tree that tolerates poor soil.",
       "A short-lived Placenta herb for the first months only.",
@@ -1150,7 +1151,7 @@ const RAW_DATA = [
   },
   {
     "id": 151,
-    "question": "Can 'Pineapple' be integrated into a Syntropic system?",
+    "question": "Can 'Pineapple' be integrated into a syntropic agroforestry design?",
     "options": [
       "Yes, it is a good Low stratum plant for the early years.",
       "No, it only grows well in a full-sun monoculture.",
@@ -1249,7 +1250,7 @@ const RAW_DATA = [
   },
   {
     "id": 160,
-    "question": "What is the role of 'Animals' in a mature Syntropic system?",
+    "question": "What is the role of 'Animals' in a mature system designed with syntropic agroforestry principles?",
     "options": [
       "They can be integrated as mobile pruners and fertilizers (silvopasture).",
       "They are never allowed in the system, because they damage young trees.",
@@ -1311,7 +1312,7 @@ const RAW_DATA = [
       "Digging deep holes to place plants at different depths"
     ],
     "answer": "A",
-    "explanation": "Like an apartment building! We fill the penthouse (Emergent), the middle floors (High/Medium), and the ground floor (Low) all at once."
+    "explanation": "Like an apartment building! We fill the penthouse (Emergent), the middle floors (High/Medium) and the ground floor (Low), as far as the soil and the design allow."
   },
   {
     "id": 166,
@@ -1348,7 +1349,7 @@ const RAW_DATA = [
   },
   {
     "id": 169,
-    "question": "What is the psychological shift required for a Syntropic farmer?",
+    "question": "What is the psychological shift required for a farmer working with syntropic agroforestry?",
     "options": [
       "From controlling nature to cooperating with nature",
       "From working less to working much harder every day",
@@ -1432,7 +1433,7 @@ const RAW_DATA = [
       "The storage of seeds in cold, dry conditions so that they stay viable longer."
     ],
     "answer": "A",
-    "explanation": "Seeds learn! A seed harvested from a Syntropic system 'remembers' the abundance and fungal connections, producing a stronger plant than a conventional seed."
+    "explanation": "Seeds learn! A seed harvested from a diverse, living system 'remembers' the abundance and fungal connections, producing a stronger plant than a conventional seed."
   },
   {
     "id": 177,
@@ -1465,7 +1466,7 @@ const RAW_DATA = [
       "It shades the soil so deeply that nothing else can germinate"
     ],
     "answer": "A",
-    "explanation": "A local challenge. Syntropy offers a solution: converting Betel Nut plantations into diverse agroforests to stabilize the slopes."
+    "explanation": "A local challenge. Syntropic agroforestry offers a solution: converting Betel Nut plantations into diverse agroforests to stabilize the slopes."
   },
   {
     "id": 180,
@@ -1498,7 +1499,7 @@ const RAW_DATA = [
       "A plant disease caused by too much contact with people"
     ],
     "answer": "A",
-    "explanation": "Why we are here! Syntropic farming isn't just production; it satisfies our deep biological need to be surrounded by thriving life."
+    "explanation": "Why we are here! Syntropic agroforestry isn't just production; it satisfies our deep biological need to be surrounded by thriving life."
   },
   {
     "id": 183,
@@ -1531,7 +1532,7 @@ const RAW_DATA = [
       "The study of rocks and soil formation"
     ],
     "answer": "A",
-    "explanation": "Syntropy is a form of Agroecology. It treats the farm as an ecosystem, not a factory."
+    "explanation": "Syntropic agroforestry is a form of agroecology. It treats the farm as an ecosystem, not a factory."
   },
   {
     "id": 186,
@@ -1542,7 +1543,7 @@ const RAW_DATA = [
       "Because it replaces the need for any pruning"
     ],
     "answer": "A",
-    "explanation": "The land speaks. The Syntropic farmer must constantly observe: Is the tree shaded? Is the soil dry? The answers are in the field, not the manual."
+    "explanation": "The land speaks. A farmer working with syntropic agroforestry keeps observing: Is the tree shaded? Is the soil dry? The answers are in the field, not the manual."
   },
   {
     "id": 187,
@@ -1575,7 +1576,7 @@ const RAW_DATA = [
       "Aerobic decomposition is harmful to soil life and should be avoided"
     ],
     "answer": "A",
-    "explanation": "We want Aerobic! Syntropic soils are fluffy and full of air. Anaerobic (compacted, wet) soils produce methane and breed pathogens."
+    "explanation": "We want Aerobic! Living, covered soils are fluffy and full of air. Anaerobic (compacted, wet) soils produce methane and breed pathogens."
   },
   {
     "id": 191,
@@ -1619,7 +1620,7 @@ const RAW_DATA = [
       "It is a shade-loving shrub that belongs in the Low stratum under fruit trees."
     ],
     "answer": "A",
-    "explanation": "A native champion. Acacia confusa is incredibly resilient and produces dense wood that feeds the soil slowly and steadily."
+    "explanation": "Taiwan acacia is native, resilient and resprouts strongly after cutting; its dense wood feeds the soil slowly and steadily."
   },
   {
     "id": 196,
@@ -1641,7 +1642,7 @@ const RAW_DATA = [
       "Pumping groundwater to irrigate the rows in dry months"
     ],
     "answer": "A",
-    "explanation": "The ultimate goal. A mature Syntropic system acts as a sponge, filtering rain and recharging springs, actually 'producing' water for the watershed."
+    "explanation": "The ultimate goal. A mature system designed with syntropic agroforestry principles acts as a sponge, filtering rain and recharging springs, actually 'producing' water for the watershed."
   },
   {
     "id": 198,
@@ -1667,14 +1668,124 @@ const RAW_DATA = [
   },
   {
     "id": 200,
-    "question": "What is the ultimate definition of 'Sustainability' in Syntropy?",
+    "question": "What is the ultimate definition of 'Sustainability' in syntropic agroforestry?",
     "options": [
       "Regeneration: leaving more energy, water and life than at the start",
       "Doing less harm to the land than conventional, high-input farming usually does",
       "Breaking even: putting back exactly as much as is taken"
     ],
     "answer": "A",
-    "explanation": "Beyond sustainability. We don't just want to sustain the status quo; we want to spiral upwards into abundance. That is Syntropy!"
+    "explanation": "Beyond sustainability. We don't just want to sustain the status quo; we want to spiral upwards into abundance: the direction of syntropy."
+  },
+  {
+    "id": 201,
+    "question": "In which order do support trees usually move through the pruning sequence taught in this course?",
+    "options": [
+      "Lift the canopy, then pollard, then coppice, then remove",
+      "Coppice first, then pollard, then lift the canopy, then remove",
+      "Remove them as soon as the crops bear, without earlier cuts"
+    ],
+    "answer": "A",
+    "explanation": "The sequence is dynamic, not a one-time list: each stage repeats as often as the system needs (a canopy lifted after planting is often lifted again about half a year later), and a tree moves on only when it takes too much space or shades out other strata. Healthy support trees keep giving biomass, protection and stability for many years."
+  },
+  {
+    "id": 202,
+    "question": "After a support tree has been coppiced, which shoot becomes its new main stem?",
+    "options": [
+      "The straightest, healthiest and most vigorous shoot; the others are cut",
+      "All shoots are kept, so that the tree grows into a dense, low bush",
+      "The lowest, weakest shoot, so that the tree stays short for a long time"
+    ],
+    "answer": "A",
+    "explanation": "The chosen shoot becomes the new leader, and the sequence starts again with canopy lifting. As in a forest, this cycle can run over many decades; ideally one or two native support trees stay until climax, pollarded at each replanting."
+  },
+  {
+    "id": 203,
+    "question": "An anchor tree stands in the planting hole of a guava (medium stratum). How is it usually managed?",
+    "options": [
+      "Lift and pollard it above the guava; remove it once it takes too much space",
+      "Coppice it every year, so that its new shoots grow up through the guava crown",
+      "Remove it in the first year, so that the guava gets all of the light at once"
+    ],
+    "answer": "A",
+    "explanation": "An anchor or support tree in the planting hole of a medium- or low-stratum tree skips coppicing: its regrowth should stay above the lower tree, so it is pollarded as often as needed. It keeps giving biomass, protection and stability until it takes too much space or something else needs the space."
+  },
+  {
+    "id": 204,
+    "question": "How are high- and emergent-stratum support trees such as Formosan alder (Alnus formosana, 臺灣赤楊 táiwān chìyáng) pruned while they grow?",
+    "options": [
+      "The canopy is lifted first; they are topped only at the desired height",
+      "They are topped every year from planting on, to keep them below two metres high",
+      "They are left unpruned until they reach their full height, and then cut down"
+    ],
+    "answer": "A",
+    "explanation": "Medium and low strata are pruned differently: they get the leader cut, so they grow sideways, for example guava at about 1.5–2 m under canopy-lifted support trees. The height depends on each design."
+  },
+  {
+    "id": 205,
+    "question": "With the three-cut method for a heavy limb, where does the final cut go?",
+    "options": [
+      "Along the outer edge of the branch collar, which stays on the tree",
+      "Flush with the trunk, so that no part of the branch is left",
+      "About 30 cm out from the trunk, leaving a stub to protect it"
+    ],
+    "answer": "A",
+    "explanation": "First an undercut, then a top cut further out that drops the limb, then the final cut just outside the branch collar. The collar walls off decay, so there is no flush cut and no stub."
+  },
+  {
+    "id": 206,
+    "question": "What is the order of work in a management round?",
+    "options": [
+      "Selective weeding, pruning, circulating the biomass, replanting",
+      "Replanting, pruning, selective weeding, then laying the biomass",
+      "Pruning, replanting, selective weeding, then removing the biomass"
+    ],
+    "answer": "A",
+    "explanation": "Weeding first shows what is there; pruning from the top down opens the light; the biomass goes back onto the soil, wood below and green on top; replanting uses the light that has just opened. Synchronised management runs harvest, prune, replant or resow."
+  },
+  {
+    "id": 207,
+    "question": "Castor bean (Ricinus communis, 蓖麻 bì má) often regrows only once or twice after cutting. How do you keep it in the system?",
+    "options": [
+      "Resow in time, so the next generation grows before the old plants go",
+      "Cut it harder each time, so that it is forced to keep on resprouting",
+      "Leave it uncut from then on, so that it lives for many more years"
+    ],
+    "answer": "A",
+    "explanation": "As in a forest, where the next generation is already there when a mature tree falls, the young castor plants should be growing well before the old ones leave. The timing depends on the site: about nine months, a year or longer. Its seeds are toxic."
+  },
+  {
+    "id": 208,
+    "question": "How many green leaves stay on a biomass banana after pruning?",
+    "options": [
+      "Two to three green leaves",
+      "Only the youngest leaf",
+      "Every leaf, yellow ones too"
+    ],
+    "answer": "A",
+    "explanation": "Target bananas keep four to five or more green leaves. Only green leaves stay: yellow leaves are cut before they turn brown, fibrous and hard to cut. Biomass banana clumps keep two to three stems."
+  },
+  {
+    "id": 209,
+    "question": "What is done with the prunings of Taiwan acacia (Acacia confusa, 相思樹 xiāng sī shù)?",
+    "options": [
+      "They are chopped and mixed with other biomass",
+      "They are burned and the ash spread on the beds",
+      "They are piled thickly around young vegetables"
+    ],
+    "answer": "A",
+    "explanation": "Taiwan acacia has allelopathic effects. Chopped and mixed with other prunings, its biomass still feeds the soil without concentrating those effects around young plants."
+  },
+  {
+    "id": 210,
+    "question": "How is John Kempf's idea that healthy plants turn nitrate into protein within about 24 hours taught in this course?",
+    "options": [
+      "As Kempf's model: a useful framework, not a measured rule",
+      "As a law of plant physiology, proven in every crop studied",
+      "As a myth that soil science has fully disproven by now"
+    ],
+    "answer": "A",
+    "explanation": "Kempf's plant health pyramid and his nitrate-to-protein timing are a practitioner model. They help us think about plant health, but they are not a measured rule, so name the source when you teach them."
   }
 ];
 
