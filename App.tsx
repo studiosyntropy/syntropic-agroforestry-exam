@@ -258,6 +258,7 @@ const App: React.FC = () => {
         {APP_NAME} v{EXAM_VERSION} (beta) · {QUESTION_COUNT} questions · updated {BANK_DATE} · Studio Syntropy 趨合工作室 ·{' '}
         <a href="https://studio-syntropy.com" target="_blank" rel="noopener noreferrer" className="underline decoration-stone-300 underline-offset-2 hover:text-emerald-700">studio-syntropy.com</a> ·{' '}
         <button type="button" onClick={() => setFeedbackOpen(true)} className="underline decoration-stone-300 underline-offset-2 hover:text-emerald-700">Send feedback</button>
+        <span className="block mt-1">Stage times and management values follow the Studio Syntropy method values (PLANTDB).</span>
       </footer>
 
       <FeedbackModal open={feedbackOpen} onClose={() => setFeedbackOpen(false)} />

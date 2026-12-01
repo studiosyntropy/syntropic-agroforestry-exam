@@ -1,8 +1,8 @@
 import { Question } from './types';
 
 export const APP_NAME = "Syntropic Agroforestry Exam";
-export const EXAM_VERSION = "2.2";
-export const BANK_DATE = "2026-11-29";
+export const EXAM_VERSION = "2.3";
+export const BANK_DATE = "2026-12-01";
 
 // Map an answer letter to an option index. Unknown letters stop the build instead of silently defaulting.
 const mapAnswer = (letter: string, id: number) => {
@@ -11,6 +11,8 @@ const mapAnswer = (letter: string, id: number) => {
   return i;
 };
 
+// Question bank v2.3 (2026-12-01): questions that use a Studio Syntropy method value (PLANTDB tab
+// 方法數值 SAF method values) list its IDs in "mv"; synchronized rounds follow OW-03, crown cover CV.
 // Question bank v2.2 (2026-11-29): November 2026 pruning and teaching rules; strata, not layers.
 // Question bank v2 (2026-11-11): one question per fact, options of similar length,
 // plant facts aligned with PLANTDB. The correct answer is listed first ("A");
@@ -212,7 +214,10 @@ const RAW_DATA = [
       "Using a computer to track the exact growth rate of every plant on the farm."
     ],
     "answer": "A",
-    "explanation": "Precisely! By pruning everything in a 'synchronized' event, we mimic a natural disturbance like a storm, ensuring the whole system restarts its growth cycle together in harmony."
+    "explanation": "Precisely! Big pruning rounds are synchronized, ideally within about two weeks, so the whole system receives the same growth signal, as after a natural disturbance like a storm; small maintenance cuts can happen in between. The two weeks are guidance: living systems call for exceptions.",
+    "mv": [
+      "OW-03"
+    ]
   },
   {
     "id": 20,
@@ -245,7 +250,13 @@ const RAW_DATA = [
       "At least 80%"
     ],
     "answer": "A",
-    "explanation": "The Emergent stratum remains sparse to allow sufficient light to reach the High, Medium, and Low strata beneath."
+    "explanation": "The Emergent stratum remains sparse to allow sufficient light to reach the High, Medium, and Low strata beneath. About 20 % emergent, 40 % high, 60 % medium and 80 % low crown cover is the reference for a mature system in natural balance, reached over about 20–30 years; a design may instead focus on the alley crops and be managed with heavier pruning.",
+    "mv": [
+      "CV-E",
+      "CV-H",
+      "CV-M",
+      "CV-L"
+    ]
   },
   {
     "id": 24,
@@ -638,10 +649,13 @@ const RAW_DATA = [
     "options": [
       "Low or Medium (it evolved in the understory)",
       "Emergent (it needs full, direct sun all day long)",
-      "High (it needs about 60–80% of full sunlight)"
+      "High (it needs about three quarters of full sun)"
     ],
     "answer": "A",
-    "explanation": "Excellent! Coffee is naturally an understory plant (Low/Medium). Growing it in full sun stresses the plant; growing it under the shade of a stratified canopy keeps it healthy and productive."
+    "explanation": "Excellent! Coffee is naturally an understory plant (Low/Medium). Growing it in full sun stresses the plant; growing it under the shade of a stratified canopy keeps it healthy and productive.",
+    "mv": [
+      "SL-H"
+    ]
   },
   {
     "id": 103,
@@ -685,7 +699,10 @@ const RAW_DATA = [
       "10 to 20 years"
     ],
     "answer": "A",
-    "explanation": "Correct. These are the sprinters of the system. They germinate quickly, cover the soil instantly, and yield a harvest while the longer-term plants are just waking up."
+    "explanation": "Correct. These are the sprinters of the system. They germinate quickly, cover the soil instantly, and yield a harvest while the longer-term plants are just waking up.",
+    "mv": [
+      "ST-P1"
+    ]
   },
   {
     "id": 107,
@@ -751,7 +768,11 @@ const RAW_DATA = [
       "It is removed in the first months, because its roots compete with every tree."
     ],
     "answer": "A",
-    "explanation": "Banana is a nurse plant in the young system! Its pseudostems are full of water, keeping the system hydrated, and its large leaves protect young cacao or coffee from the harsh noon sun. In our Taiwan plant database, dessert banana is a Secondary I plant (about 2–5 years); the native 臺灣芭蕉 (táiwān bājiāo) enters a little earlier, from Placenta II."
+    "explanation": "Banana is a nurse plant in the young system! Its pseudostems are full of water, keeping the system hydrated, and its large leaves protect young cacao or coffee from the harsh noon sun. In our Taiwan plant database, dessert banana is a Secondary I plant (about 2–5 years); the native 臺灣芭蕉 (táiwān bājiāo) enters a little earlier, from Placenta II.",
+    "mv": [
+      "ST-P2",
+      "ST-S1"
+    ]
   },
   {
     "id": 113,
@@ -795,7 +816,10 @@ const RAW_DATA = [
       "To stop the roots from spreading sideways into the neighboring rows."
     ],
     "answer": "A",
-    "explanation": "Pollarding keeps a large tree in the system without it shading everything out, and gives wood for construction or mulch. It is one stage of a dynamic sequence (lift the canopy, pollard, coppice, remove): each stage repeats as often as the system needs, so healthy support trees keep working for many years."
+    "explanation": "Pollarding keeps a large tree in the system without it shading everything out, and gives wood for construction or mulch. It is one stage of a dynamic sequence (lift the canopy, pollard, coppice, remove): each stage repeats as often as the system needs, so healthy support trees keep working for many years.",
+    "mv": [
+      "PR-01"
+    ]
   },
   {
     "id": 117,
@@ -861,7 +885,10 @@ const RAW_DATA = [
       "Only after the tree has dropped all of its leaves in winter."
     ],
     "answer": "A",
-    "explanation": "Light is the trigger! As soon as the lower strata (like coffee or vegetables) are shaded beyond their capacity, we prune the upper stratum to reopen the 'light window'. A support tree moves on to the next stage of its pruning sequence (lift the canopy, pollard, coppice, remove) only when it takes too much space or shades out the other strata; until then, each stage can be repeated as often as needed."
+    "explanation": "Light is the trigger! As soon as the lower strata (like coffee or vegetables) are shaded beyond their capacity, we prune the upper stratum to reopen the 'light window'. A support tree moves on to the next stage of its pruning sequence (lift the canopy, pollard, coppice, remove) only when it takes too much space or shades out the other strata; until then, each stage can be repeated as often as needed.",
+    "mv": [
+      "PR-01"
+    ]
   },
   {
     "id": 124,
@@ -1004,7 +1031,11 @@ const RAW_DATA = [
       "They plant far too many tall trees close together in every row."
     ],
     "answer": "A",
-    "explanation": "A critical distinction! A cactus is short but needs 100% sun (Emergent). If you put it in the 'Low' stratum (shade) because it is short, it will rot."
+    "explanation": "A critical distinction! A cactus is short but needs 100% sun (Emergent). If you put it in the 'Low' stratum (shade) because it is short, it will rot.",
+    "mv": [
+      "SL-E",
+      "SL-L"
+    ]
   },
   {
     "id": 137,
@@ -1136,7 +1167,10 @@ const RAW_DATA = [
       "Oak"
     ],
     "answer": "A",
-    "explanation": "Correct. Papaya grows fast, fruits early (year 1-3), and then declines. It bridges the gap between the Placenta vegetables and the longer-term fruit trees."
+    "explanation": "Correct. Papaya grows fast, fruits early (year 1-3), and then declines. It bridges the gap between the Placenta vegetables and the longer-term fruit trees.",
+    "mv": [
+      "ST-S1"
+    ]
   },
   {
     "id": 150,
@@ -1686,7 +1720,10 @@ const RAW_DATA = [
       "Remove them as soon as the crops bear, without earlier cuts"
     ],
     "answer": "A",
-    "explanation": "The sequence is dynamic, not a one-time list: each stage repeats as often as the system needs (a canopy lifted after planting is often lifted again about half a year later), and a tree moves on only when it takes too much space or shades out other strata. Healthy support trees keep giving biomass, protection and stability for many years."
+    "explanation": "The sequence is dynamic, not a one-time list: each stage repeats as often as the system needs (a canopy lifted after planting is often lifted again about half a year later), and a tree moves on only when it takes too much space or shades out other strata. Healthy support trees keep giving biomass, protection and stability for many years.",
+    "mv": [
+      "PR-01"
+    ]
   },
   {
     "id": 202,
@@ -1697,7 +1734,11 @@ const RAW_DATA = [
       "The lowest, weakest shoot, so that the tree stays short for a long time"
     ],
     "answer": "A",
-    "explanation": "The chosen shoot becomes the new leader, and the sequence starts again with canopy lifting. As in a forest, this cycle can run over many decades; ideally one or two native support trees stay until climax, pollarded at each replanting."
+    "explanation": "The chosen shoot becomes the new leader, and the sequence starts again with canopy lifting. As in a forest, this cycle can run over many decades; ideally one or two native support trees stay until climax, pollarded at each replanting.",
+    "mv": [
+      "PR-01",
+      "PR-04"
+    ]
   },
   {
     "id": 203,
@@ -1708,7 +1749,10 @@ const RAW_DATA = [
       "Remove it in the first year, so that the guava gets all of the light at once"
     ],
     "answer": "A",
-    "explanation": "An anchor or support tree in the planting hole of a medium- or low-stratum tree skips coppicing: its regrowth should stay above the lower tree, so it is pollarded as often as needed. It keeps giving biomass, protection and stability until it takes too much space or something else needs the space."
+    "explanation": "An anchor or support tree in the planting hole of a medium- or low-stratum tree skips coppicing: its regrowth should stay above the lower tree, so it is pollarded as often as needed. It keeps giving biomass, protection and stability until it takes too much space or something else needs the space.",
+    "mv": [
+      "PR-02"
+    ]
   },
   {
     "id": 204,
@@ -1719,7 +1763,11 @@ const RAW_DATA = [
       "They are left unpruned until they reach their full height, and then cut down"
     ],
     "answer": "A",
-    "explanation": "Medium and low strata are pruned differently: they get the leader cut, so they grow sideways, for example guava at about 1.5–2 m under canopy-lifted support trees. The height depends on each design."
+    "explanation": "Medium and low strata are pruned differently: they get the leader cut, so they grow sideways, for example guava at about 1.5–2 m under canopy-lifted support trees. The height depends on each design.",
+    "mv": [
+      "PR-03",
+      "HT-01"
+    ]
   },
   {
     "id": 205,
@@ -1730,7 +1778,10 @@ const RAW_DATA = [
       "About 30 cm out from the trunk, leaving a stub to protect it"
     ],
     "answer": "A",
-    "explanation": "First an undercut, then a top cut further out that drops the limb, then the final cut just outside the branch collar. The collar walls off decay, so there is no flush cut and no stub."
+    "explanation": "First an undercut, then a top cut further out that drops the limb, then the final cut just outside the branch collar. The collar walls off decay, so there is no flush cut and no stub.",
+    "mv": [
+      "PR-05"
+    ]
   },
   {
     "id": 206,
@@ -1741,7 +1792,11 @@ const RAW_DATA = [
       "Pruning, replanting, selective weeding, then removing the biomass"
     ],
     "answer": "A",
-    "explanation": "Weeding first shows what is there; pruning from the top down opens the light; the biomass goes back onto the soil, wood below and green on top; replanting uses the light that has just opened. Synchronised management runs harvest, prune, replant or resow."
+    "explanation": "Weeding first shows what is there; pruning from the top down opens the light; the biomass goes back onto the soil, wood below and green on top; replanting uses the light that has just opened. Synchronised management runs harvest, prune, replant or resow.",
+    "mv": [
+      "OW-01",
+      "OW-02"
+    ]
   },
   {
     "id": 207,
@@ -1752,7 +1807,10 @@ const RAW_DATA = [
       "Leave it uncut from then on, so that it lives for many more years"
     ],
     "answer": "A",
-    "explanation": "As in a forest, where the next generation is already there when a mature tree falls, the young castor plants should be growing well before the old ones leave. The timing depends on the site: about nine months, a year or longer. Its seeds are toxic."
+    "explanation": "As in a forest, where the next generation is already there when a mature tree falls, the young castor plants should be growing well before the old ones leave. The timing depends on the site: about nine months, a year or longer. Its seeds are toxic.",
+    "mv": [
+      "SP-01"
+    ]
   },
   {
     "id": 208,
@@ -1763,7 +1821,13 @@ const RAW_DATA = [
       "Every leaf, yellow ones too"
     ],
     "answer": "A",
-    "explanation": "Target bananas keep four to five or more green leaves. Only green leaves stay: yellow leaves are cut before they turn brown, fibrous and hard to cut. Biomass banana clumps keep two to three stems."
+    "explanation": "Target bananas keep four to five or more green leaves. Only green leaves stay: yellow leaves are cut before they turn brown, fibrous and hard to cut. Biomass banana clumps keep two to three stems.",
+    "mv": [
+      "BA-01",
+      "BA-02",
+      "BA-03",
+      "BA-04"
+    ]
   },
   {
     "id": 209,
@@ -1774,7 +1838,10 @@ const RAW_DATA = [
       "They are piled thickly around young vegetables"
     ],
     "answer": "A",
-    "explanation": "Taiwan acacia has allelopathic effects. Chopped and mixed with other prunings, its biomass still feeds the soil without concentrating those effects around young plants."
+    "explanation": "Taiwan acacia has allelopathic effects. Chopped and mixed with other prunings, its biomass still feeds the soil without concentrating those effects around young plants.",
+    "mv": [
+      "SP-02"
+    ]
   },
   {
     "id": 210,

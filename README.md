@@ -6,7 +6,7 @@ Each attempt draws 30 random questions from the bank and shuffles the answer opt
 ## How it is updated (one release path)
 
 1. Edit the questions in `constants.ts` (the correct answer is listed first; the app shuffles the options on every attempt).
-2. Keep plant facts in line with PLANTDB, the Studio Syntropy plant database (stages, strata, invasive and threatened species).
+2. Keep plant facts in line with PLANTDB, the Studio Syntropy plant database (stages, strata, invasive and threatened species). Questions that use a Studio Syntropy method value (PLANTDB tab 方法數值 SAF method values: stage times, strata light, crown cover, pruning sequences, heights, order of work, bananas, castor, Taiwan acacia, typhoons) list its IDs in `mv`, for example `"mv": ["PR-01"]`; when a value changes in the tab, search the bank for its ID.
 3. Raise `EXAM_VERSION` and set `BANK_DATE`; the footer shows both and the number of questions.
 4. Commit to `main`. Vercel deploys automatically. This is the only release path (the former GitHub Pages copy was retired on 2026-11-11).
 
