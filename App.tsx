@@ -203,7 +203,7 @@ const App: React.FC = () => {
               </Button>
             </div>
             
-            <p className="text-xs text-stone-400">Official Certification Module • Agenda Götsch</p>
+            <p className="text-xs text-stone-400">Course exam · Studio Syntropy · Tzu Chi University USR Center</p>
           </div>
         )}
 
