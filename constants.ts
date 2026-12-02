@@ -1,8 +1,8 @@
 import { Question } from './types';
 
 export const APP_NAME = "Syntropic Agroforestry Exam";
-export const EXAM_VERSION = "2.3";
-export const BANK_DATE = "2026-12-01";
+export const EXAM_VERSION = "2.4";
+export const BANK_DATE = "2026-12-02";
 
 // Map an answer letter to an option index. Unknown letters stop the build instead of silently defaulting.
 const mapAnswer = (letter: string, id: number) => {
@@ -1773,7 +1773,7 @@ const RAW_DATA = [
     "id": 205,
     "question": "With the three-cut method for a heavy limb, where does the final cut go?",
     "options": [
-      "Along the outer edge of the branch collar, which stays on the tree",
+      "Just outside the branch collar, never cutting into it",
       "Flush with the trunk, so that no part of the branch is left",
       "About 30 cm out from the trunk, leaving a stub to protect it"
     ],
