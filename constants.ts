@@ -1,7 +1,7 @@
 import { Question } from './types';
 
 export const APP_NAME = "Syntropic Agroforestry Exam";
-export const EXAM_VERSION = "2.4";
+export const EXAM_VERSION = "2.5";
 export const BANK_DATE = "2026-12-02";
 
 // Map an answer letter to an option index. Unknown letters stop the build instead of silently defaulting.
@@ -11,6 +11,8 @@ const mapAnswer = (letter: string, id: number) => {
   return i;
 };
 
+// Question bank v2.5 (2026-12-02): six questions that repeated a fact removed; Napier grass, guinea grass
+// (incl. 'Mombasa'), castor bean and Tithonia carry the PLANTDB cautions (avoid list, native alternatives).
 // Question bank v2.3 (2026-12-01): questions that use a Studio Syntropy method value (PLANTDB tab
 // 方法數值 SAF method values) list its IDs in "mv"; synchronized rounds follow OW-03, crown cover CV.
 // Question bank v2.2 (2026-11-29): November 2026 pruning and teaching rules; strata, not layers.
@@ -28,17 +30,6 @@ const RAW_DATA = [
     ],
     "answer": "A",
     "explanation": "Excellent start! Syntropy is the biological opposite of entropy. While physics often highlights how energy dissipates (entropy), life has the miraculous ability to organize energy and build complexity over time."
-  },
-  {
-    "id": 2,
-    "question": "What is the primary factor used to determine which vertical 'Strata' a plant belongs to?",
-    "options": [
-      "The amount of light the plant needs to thrive at maturity.",
-      "The maximum height the plant reaches when fully grown.",
-      "The depth and reach of the plant's root system in the soil."
-    ],
-    "answer": "A",
-    "explanation": "A very common misconception clarified! In our forest architecture, strata is about 'light, not height.' We arrange plants based on how much sun they need—whether they are sun-hungry Emergents or shade-loving Low strata species."
   },
   {
     "id": 3,
@@ -203,7 +194,7 @@ const RAW_DATA = [
       "They form a permanent canopy that shades the young fruit trees below."
     ],
     "answer": "A",
-    "explanation": "A vital piece of the puzzle! These grasses are incredibly efficient at photosynthesizing in full sun, allowing us to grow a massive amount of 'fertilizer' right on site. In Taiwan, the native 五節芒 (Miscanthus floridulus, wǔ jié máng) is preferred, because Napier grass and guinea grass are listed as invasive."
+    "explanation": "A vital piece of the puzzle! These grasses are incredibly efficient at photosynthesizing in full sun, allowing us to grow a massive amount of 'fertilizer' right on site. In Taiwan, the native 五節芒 (Miscanthus floridulus, wǔ jié máng) is preferred: Napier grass and guinea grass are among Taiwan's 20 harmful invasive plants, so existing stands are used and managed, but not spread."
   },
   {
     "id": 19,
@@ -290,17 +281,6 @@ const RAW_DATA = [
     ],
     "answer": "A",
     "explanation": "Life is viewed as a cooperative venture where every organism performs its role effectively when moved by its inner motivation or pleasure."
-  },
-  {
-    "id": 32,
-    "question": "Which 'Strata Pair' is often combined in a single row to reduce management needs?",
-    "options": [
-      "Emergent + Medium",
-      "High + Emergent",
-      "Medium + High"
-    ],
-    "answer": "A",
-    "explanation": "Skipping a stratum (pairing Emergent with Medium or High with Low) creates a clear vertical gap that allows light to penetrate better and reduces canopy conflict."
   },
   {
     "id": 33,
@@ -479,17 +459,6 @@ const RAW_DATA = [
     "explanation": "Exactly. During the Accumulation stage, we focus on 'fattening' the system with wood and carbon to create the rich, fungal-heavy soil that Climax species love."
   },
   {
-    "id": 71,
-    "question": "What is the 'Department of Censorship' in syntropic agroforestry?",
-    "options": [
-      "Pests and diseases that remove plants no longer useful to the system",
-      "A government agency that sets limits on the size of farms in a region",
-      "A group of local farmers who decide which seeds may be planted"
-    ],
-    "answer": "A",
-    "explanation": "A deep philosophical catch! Pests are seen as the system's quality control; they target the weak or 'senescent' plants to make room for new life."
-  },
-  {
     "id": 72,
     "question": "Which of these describes the 'Poop Loop' (Microbial Loop) in nutrient cycling?",
     "options": [
@@ -575,7 +544,7 @@ const RAW_DATA = [
       "Guinea grass 'Mombasa', sown as the main mulch crop"
     ],
     "answer": "A",
-    "explanation": "In Taiwan, Napier grass (象草 xiàng cǎo) and guinea grass, including 'Mombasa' (大黍 dà shǔ), are listed as invasive: use and manage stands that already exist, but do not spread them. The native 五節芒 (wǔ jié máng) is the preferred C4 biomass grass."
+    "explanation": "In Taiwan, Napier grass (象草 xiàng cǎo) and guinea grass, including 'Mombasa' (大黍 dà shǔ), are among the 20 harmful invasive plants on the avoid list: Napier grass escapes along waterways and smothers native vegetation, and guinea grass spreads by abundant seed, its dry stands a fire risk. Use and manage stands that already exist, but do not spread them. The native 五節芒 (wǔ jié máng) is the preferred C4 biomass grass; 芒 (Miscanthus sinensis, máng), 甜根子草 (Saccharum spontaneum, tián gēn zǐ cǎo), 棕葉蘆 (Thysanolaena latifolia, zōng yè lú) and 開卡蘆 (Phragmites karka, kāi kǎ lú) are further native options."
   },
   {
     "id": 94,
@@ -616,7 +585,7 @@ const RAW_DATA = [
     "options": [
       "Design and foresight",
       "Adding soil amendments",
-      "Planting the target fruit trees"
+      "Planting the fruit trees"
     ],
     "answer": "A",
     "explanation": "Because systems designed with syntropic agroforestry principles are complex, success starts with a well-thought-out design that considers the system's evolution over decades."
@@ -754,7 +723,7 @@ const RAW_DATA = [
     "options": [
       "North–South",
       "East–West",
-      "It does not matter"
+      "Any direction"
     ],
     "answer": "A",
     "explanation": "Correct! A North-South orientation generally ensures that both sides of the row get equal sunlight throughout the day, preventing one side from being permanently shaded."
@@ -971,12 +940,12 @@ const RAW_DATA = [
     "id": 131,
     "question": "Castor bean (Ricinus communis, 蓖麻 bì má) produces biomass very quickly. What must a designer in Taiwan keep in mind?",
     "options": [
-      "Its seeds are toxic and it spreads on its own, so use it with care.",
+      "Its seeds are highly toxic and it can spread, so use it with care.",
       "It is a native nitrogen-fixer that can be planted without limits.",
       "It is a long-lived climax tree that needs deep shade to grow."
     ],
     "answer": "A",
-    "explanation": "Castor bean builds biomass fast: it establishes quickly, breaks compacted soil and gives the first heavy pruning material. But its seeds are highly toxic, and in Taiwan it is naturalized and spreads on its own. Use it with care and manage where it seeds."
+    "explanation": "Castor bean builds biomass fast: it establishes quickly, breaks compacted soil and gives the first heavy pruning material. But its seeds contain ricin and are highly toxic if chewed, so keep them away from children and livestock. In Taiwan it is naturalized, spreads on its own and is on the avoid list as a soft, fast pioneer. Where you can, use native pioneers such as 血桐 (Macaranga tanarius, xiě tóng), 白匏子 (Mallotus paniculatus, bái páo zǐ), 通脫木 (Tetrapanax papyriferus, tōng tuō mù) or 野牡丹 (Melastoma septemnervium, yě mǔ dān); where castor is used, manage where it seeds."
   },
   {
     "id": 132,
@@ -1060,17 +1029,6 @@ const RAW_DATA = [
     "explanation": "The system must pay for itself! We need to grow more energy (wood/leaves) to feed the soil than we remove in the form of fruit/vegetables."
   },
   {
-    "id": 139,
-    "question": "In the 'Accumulation' phase, what is the soil characteristic?",
-    "options": [
-      "Shifting from bacterial to fungal dominance",
-      "Dominated by bacteria, with very few fungi",
-      "Sterile, with almost no microbial life"
-    ],
-    "answer": "A",
-    "explanation": "Correct. As we add wood and carbon, the soil biology shifts. We move from the bacterial dominance of a field to the fungal dominance of a forest."
-  },
-  {
     "id": 140,
     "question": "Tithonia diversifolia (Mexican sunflower, 王爺葵 wáng yé kuí) is rich in phosphorus. How should it be handled in Taiwan?",
     "options": [
@@ -1079,7 +1037,7 @@ const RAW_DATA = [
       "It is a slow-growing timber tree that is reserved for the climax stage."
     ],
     "answer": "A",
-    "explanation": "Tithonia grows rapidly and accumulates phosphorus in its leaves, so chopping it feeds fruit trees. In Taiwan it is listed as invasive: use and manage stands that are already there, and do not spread it to new places."
+    "explanation": "Tithonia grows rapidly and accumulates phosphorus in its leaves, so chopping it feeds fruit trees. In Taiwan it is listed as invasive and is on the avoid list: use and manage stands that are already there, cut them before they flower so they set no seed, and do not spread it to new places. Native alternatives are 臺灣澤蘭 (Eupatorium formosanum, táiwān zé lán) and 青苧麻 (Boehmeria nivea var. tenacissima, qīng zhù má)."
   },
   {
     "id": 141,
@@ -1171,17 +1129,6 @@ const RAW_DATA = [
     "mv": [
       "ST-S1"
     ]
-  },
-  {
-    "id": 150,
-    "question": "What is the 'Information' given to the system by pruning shears?",
-    "options": [
-      "Renewal and growth",
-      "Panic and decline",
-      "Death and decay"
-    ],
-    "answer": "A",
-    "explanation": "Pruning is communication! The cut tells the plant: 'You are not old; grow again!' This pulse of youth rejuvenates the whole system."
   },
   {
     "id": 151,
@@ -1415,17 +1362,6 @@ const RAW_DATA = [
     "explanation": "It is a healing technology. By using hardy pioneer plants (placenta), we can bring life back to even the most compacted, dead soils."
   },
   {
-    "id": 172,
-    "question": "What is the 'Climax' phase?",
-    "options": [
-      "The stage of maximum stability, quality and complexity",
-      "The final harvest, after which the farm is cleared",
-      "The first planting phase, when the seeds are sown"
-    ],
-    "answer": "A",
-    "explanation": "The destination! The Climax phase is when the system has abundant resources, high-value timber/fruit, and requires less external input."
-  },
-  {
     "id": 173,
     "question": "What is 'Light pruning' vs 'Drastic pruning'?",
     "options": [
@@ -1452,7 +1388,7 @@ const RAW_DATA = [
     "question": "Why is 'Diversity' essentially 'Safety'?",
     "options": [
       "If one crop fails from weather or disease, others still thrive.",
-      "Diverse farms look more attractive and draw in more paying visitors each year.",
+      "Diverse farms look more attractive and draw more visitors.",
       "Diversity means more species to sell, so prices rise."
     ],
     "answer": "A",
@@ -1807,7 +1743,7 @@ const RAW_DATA = [
       "Leave it uncut from then on, so that it lives for many more years"
     ],
     "answer": "A",
-    "explanation": "As in a forest, where the next generation is already there when a mature tree falls, the young castor plants should be growing well before the old ones leave. The timing depends on the site: about nine months, a year or longer. Its seeds are toxic.",
+    "explanation": "As in a forest, where the next generation is already there when a mature tree falls, the young castor plants should be growing well before the old ones leave. The timing depends on the site: about nine months, a year or longer. Its seeds are highly toxic (ricin): keep them away from children and livestock.",
     "mv": [
       "SP-01"
     ]
