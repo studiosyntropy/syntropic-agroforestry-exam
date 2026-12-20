@@ -1,0 +1,4 @@
+/* Tailwind, compiled at build time (exam 2.6.1); the theme is in tailwind.config.js */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

@@ -20,3 +20,5 @@ Each attempt draws 30 random questions from the bank and shuffles the answer opt
 ## Run locally
 
 `npm install`, then `npm run dev`. No API key is needed; the questions come from `constants.ts`.
+
+Everything the exam shows is hosted with it, so nothing loads from outside (since 2.6.1): Tailwind is compiled at build time (`tailwind.config.js`, `index.css`), the fonts are in `public/fonts`, and the certificate's paper grain is in `public/textures` (an original texture, made with `tools/textures/make_paper_grain.py`).

@@ -43,7 +43,7 @@ export const ResultsView: React.FC<ResultsViewProps> = ({ state, onRestart }) =>
 
         {/* Certificate Container */}
         <div ref={certificateRef} className="ss-light bg-white p-1 md:p-2 shadow-2xl w-full max-w-3xl mx-auto overflow-hidden">
-          <div className="border-4 border-double border-stone-800 p-8 md:p-12 flex flex-col items-center text-center relative bg-[url('https://www.transparenttextures.com/patterns/cream-paper.png')]">
+          <div className="border-4 border-double border-stone-800 p-8 md:p-12 flex flex-col items-center text-center relative bg-[url('/textures/paper-grain.png')]">
             
             {/* Header */}
             <div className="space-y-3 mb-8 w-full border-b-2 border-stone-800 pb-8">
