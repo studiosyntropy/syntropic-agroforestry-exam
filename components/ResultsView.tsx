@@ -42,7 +42,7 @@ export const ResultsView: React.FC<ResultsViewProps> = ({ state, onRestart }) =>
         </div>
 
         {/* Certificate Container */}
-        <div ref={certificateRef} className="bg-white p-1 md:p-2 shadow-2xl w-full max-w-3xl mx-auto overflow-hidden">
+        <div ref={certificateRef} className="ss-light bg-white p-1 md:p-2 shadow-2xl w-full max-w-3xl mx-auto overflow-hidden">
           <div className="border-4 border-double border-stone-800 p-8 md:p-12 flex flex-col items-center text-center relative bg-[url('https://www.transparenttextures.com/patterns/cream-paper.png')]">
             
             {/* Header */}
@@ -56,7 +56,7 @@ export const ResultsView: React.FC<ResultsViewProps> = ({ state, onRestart }) =>
               <p className="text-xl italic text-stone-900 serif">This is to certify that</p>
               
               <div className="space-y-2">
-                <h3 className="text-4xl md:text-6xl serif text-blue-900 py-2 border-b border-stone-200 inline-block px-8">
+                <h3 className="text-4xl md:text-6xl serif text-magpie py-2 border-b border-stone-200 inline-block px-8">
                   {state.studentName || "Student Name"}
                 </h3>
                 <p className="text-stone-500 font-sans text-sm tracking-wider uppercase mt-2">Student ID: {state.studentId || "000000"}</p>
@@ -64,7 +64,7 @@ export const ResultsView: React.FC<ResultsViewProps> = ({ state, onRestart }) =>
 
               <div className="pt-6">
                 <p className="text-stone-900 font-sans text-lg">Has successfully completed the examination with a score of:</p>
-                <p className="text-6xl md:text-7xl font-bold text-red-700 py-4 font-sans">{percentage}%</p>
+                <p className="text-6xl md:text-7xl font-bold text-djulis py-4 font-sans">{percentage}%</p>
               </div>
 
               <div className="pb-8">
@@ -114,8 +114,8 @@ export const ResultsView: React.FC<ResultsViewProps> = ({ state, onRestart }) =>
       {/* Header */}
       <div className="p-8 text-center border-b border-stone-100 bg-stone-50/50">
         <div className="mb-4 flex justify-center">
-          <div className="bg-amber-100 p-4 rounded-full">
-             <AlertCircle className="w-10 h-10 text-amber-600" />
+          <div className="bg-sun/20 p-4 rounded-full">
+             <AlertCircle className="w-10 h-10 text-suntext" />
           </div>
         </div>
         <h2 className="text-2xl font-bold text-stone-800 mb-2 serif">{state.studentName}, Score: {percentage}%</h2>

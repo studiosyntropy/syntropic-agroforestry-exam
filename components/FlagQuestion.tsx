@@ -85,7 +85,7 @@ export const FlagQuestion: React.FC<FlagQuestionProps> = ({ question, selectedAn
         />
       </label>
       {status === 'error' && (
-        <p role="alert" className="text-sm font-bold text-red-800">
+        <p role="alert" className="text-sm font-bold text-clay">
           Could not send right now.{' '}
           <a
             className="underline"

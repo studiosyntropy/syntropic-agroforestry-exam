@@ -4,42 +4,111 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Syntropic Agroforestry Exam</title>
-    <meta name="theme-color" content="#1D3A26" />
+    <meta name="theme-color" content="#22432c" />
+    <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/png" sizes="32x32" href="./v8-favicon.png" />
     <link rel="apple-touch-icon" href="./v8-app-icon.png" />
+    <link rel="preload" href="/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/tokens.css" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-      // Studio Syntropy palette (studio-syntropy.com): the app's emerald and stone classes map to the brand greens and paper tones
+      // Studio Syntropy design system 2.0 (exam 2.6), family 森林 Forest; the Night theme follows the phone.
+      // The app's emerald and stone classes take their colours from CSS variables (RGB channels, so opacity steps
+      // such as bg-white/80 keep working), set in the <style> below for the light and the Night theme.
+      const v = (n) => `rgb(var(--${n}) / <alpha-value>)`;
+      const scale = (p, steps) => Object.fromEntries(steps.map((s) => [s, v(`${p}-${s}`)]));
       tailwind.config = {
         theme: {
           extend: {
             colors: {
+              emerald: scale('em', [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]),
+              stone: scale('st', [50, 100, 200, 300, 400, 500, 600, 700, 800, 900]),
+              white: v('x-card'), black: v('x-scrim'), paper: v('x-paper'),
+              sun: v('x-sun'), suntext: v('x-sun-text'), onsun: v('x-on-sun'),
               // design system 2.0.2 feedback: moss = fits here, clay = doesn't fit here (always with words and an icon)
-              moss: '#4F7D3B', clay: '#9A4F1F',
-              emerald: { 50: '#F1F5E8', 100: '#E3EBCB', 200: '#CADCAA', 300: '#A9C47E', 400: '#86A646', 500: '#5F8A3A', 600: '#3E6A2E', 700: '#335A27', 800: '#294A21', 900: '#1D3A26', 950: '#13281A' },
-              stone: { 50: '#FBF8F1', 100: '#F5F1E6', 200: '#E6DFCC', 300: '#CFC5AC', 400: '#A89F88', 500: '#6F6A58', 600: '#4F5A4B', 700: '#3F5444', 800: '#2A3B2E', 900: '#1D3A26' }
+              moss: v('x-fits'), clay: v('x-clay'),
+              // certificate: the student's name in Magpie blue, the score in Djulis wine
+              magpie: v('x-magpie'), djulis: v('x-djulis')
             },
+            // focus rings in the 2.0 focus colour
+            ringColor: { emerald: { 500: v('x-focus') } },
             fontFamily: {
-              sans: ['"Atkinson Hyperlegible Next"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
-              serif: ['"Bricolage Grotesque"', '"Atkinson Hyperlegible Next"', '"Noto Sans TC"', 'sans-serif']
-            }
+              sans: ['Inter', '"Noto Sans TC"', '"PingFang TC"', '"Microsoft JhengHei"', 'system-ui', 'sans-serif'],
+              serif: ['Inter', '"Noto Sans TC"', '"PingFang TC"', '"Microsoft JhengHei"', 'system-ui', 'sans-serif']
+            },
+            // design system 2.0: no shadows
+            boxShadow: { sm: 'none', DEFAULT: 'none', md: 'none', lg: 'none', xl: 'none', '2xl': 'none', inner: 'none' }
           }
         }
       };
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Dancing+Script:wght@700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
+      @font-face { font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/fonts/inter-latin-opsz-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: "Inter"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/fonts/inter-latin-ext-normal-subset.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+      @font-face { font-family: "Inter"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(/fonts/inter-latin-opsz-italic.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: "Inter"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(/fonts/inter-latin-ext-italic-subset.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+      @font-face { font-family: "Noto Sans TC"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/fonts/noto-sans-tc-subset.woff2) format("woff2"); }
+      @font-face { font-family: "Dancing Script"; font-style: normal; font-display: swap; font-weight: 400 700; src: url(/fonts/dancing-script.woff2) format("woff2"); }
+
+      /* exam colours from design system 2.0 as RGB channels: st = paper and ink, em = 森林 Forest; light theme
+         (also inside .ss-light: the certificate stays a light paper document in both themes, so screenshots look the same) */
+      :root, .ss-light {
+        --x-card: 251 249 243; --x-paper: 245 241 230; --x-scrim: 8 14 10;
+        --st-50: 251 249 243; --st-100: 245 241 230; --st-200: 227 220 203; --st-300: 211 203 182; --st-400: 100 110 98;
+        --st-500: 90 101 92; --st-600: 86 100 90; --st-700: 62 76 66; --st-800: 42 58 47; --st-900: 28 43 33;
+        --em-50: 238 243 228; --em-100: 223 233 207; --em-200: 200 217 176; --em-300: 169 196 126; --em-400: 134 166 70;
+        --em-500: 95 138 58; --em-600: 63 106 46; --em-700: 51 90 39; --em-800: 41 74 33; --em-900: 34 67 44; --em-950: 26 51 34;
+        --x-sun: 215 162 62; --x-sun-text: 154 106 18; --x-on-sun: 28 43 33;
+        --x-fits: 79 125 59; --x-clay: 154 79 31; --x-magpie: 28 45 77; --x-djulis: 132 53 74; --x-focus: 11 92 173;
+      }
+      /* Night theme: follows the phone */
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --x-card: 29 42 33; --x-paper: 17 26 20;
+          --st-50: 29 42 33; --st-100: 17 26 20; --st-200: 38 53 43; --st-300: 51 70 58; --st-400: 150 162 147;
+          --st-500: 166 177 162; --st-600: 185 196 178; --st-700: 208 214 200; --st-800: 223 224 211; --st-900: 233 228 214;
+          --em-50: 24 36 26; --em-100: 28 38 24; --em-200: 42 61 39; --em-300: 61 87 53; --em-400: 95 138 74;
+          --em-500: 128 170 98; --em-600: 157 194 123; --em-700: 180 211 148; --em-800: 200 224 174; --em-900: 220 229 214; --em-950: 233 239 227;
+          --x-sun-text: 227 180 90;
+          --x-fits: 157 194 123; --x-clay: 224 145 95; --x-magpie: 160 190 245; --x-djulis: 238 167 181; --x-focus: 142 197 255;
+        }
+      }
+      html { color-scheme: light; }
+      @media (prefers-color-scheme: dark) { html { color-scheme: dark; } }
       body {
-        font-family: 'Atkinson Hyperlegible Next', 'Noto Sans TC', system-ui, sans-serif;
-        background-color: #F5F1E6; /* Studio Syntropy paper */
+        font-family: Inter, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+        font-feature-settings: "cv05" 1, "cv08" 1;
+        background-color: rgb(var(--x-paper));
+        color: rgb(var(--st-800));
       }
       h1, h2, h3, .serif {
-        font-family: 'Bricolage Grotesque', 'Atkinson Hyperlegible Next', 'Noto Sans TC', sans-serif;
+        font-family: Inter, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
       }
       .signature {
         font-family: 'Dancing Script', cursive;
+        font-weight: 700;
       }
-      
+      :focus-visible { outline-color: rgb(var(--x-focus)); }
+
+      /* tool bar (design system 2.0.3): the mark with 趨合工作室 Studio Syntropy set in type, then the exam's name;
+         on phones the logo line comes first and the exam's name below it, as in Strata & Time */
+      .ss-bar-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 4rem; }
+      .ss-home { display: flex; align-items: center; gap: 12px; min-width: 0; }
+      .ss-mark { display: block; flex: none; cursor: pointer; }
+      .ss-mark img { display: block; width: 36px; height: 36px; }
+      .ss-sig { display: grid; gap: 2px; line-height: 1.1; white-space: nowrap; cursor: pointer; }
+      .ss-sig-zh { font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; font-size: 0.9375rem; font-weight: 500; letter-spacing: 0.16em; }
+      .ss-sig-en { font-size: 0.875rem; font-weight: 500; letter-spacing: 0.01em; }
+      .ss-app { display: grid; grid-template-columns: auto auto; grid-template-areas: "t b" "k b"; column-gap: 12px; align-items: center; justify-content: start; min-width: 0; border-left: 1px solid rgb(var(--st-200)); padding-left: 12px; }
+      .ss-t { grid-area: t; } .ss-k { grid-area: k; } .ss-b { grid-area: b; }
+      @media (max-width: 767px) {
+        .ss-bar-in { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "mark sig tools" "app app app"; column-gap: 10px; row-gap: 6px; padding-block: 10px; }
+        .ss-home { display: contents; }
+        .ss-mark { grid-area: mark; } .ss-sig { grid-area: sig; } .ss-tools { grid-area: tools; }
+        .ss-app { grid-area: app; border-left: 0; padding-left: 0; grid-template-areas: "t b"; }
+        .ss-k { display: none; }
+      }
+
       /* Animation Keyframes */
       @keyframes fadeIn {
         from { opacity: 0; }
@@ -73,11 +142,11 @@
         background: transparent;
       }
       ::-webkit-scrollbar-thumb {
-        background: #CFC5AC;
+        background: rgb(var(--st-300));
         border-radius: 4px;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #3F5444;
+        background: rgb(var(--st-700));
       }
     </style>
   <script type="importmap">

@@ -1,0 +1,280 @@
+/* Studio Syntropy design system 2.0 · tokens
+   Generated from tokens.json (design system artifact version 1797737581-5dad, 20 Dec 2026) by make_tokens_css.py.
+   Do not edit by hand: change the design system, then generate again for every tool. */
+
+:root {
+  /* colour, Paper theme */
+  --paper: #f5f1e6;
+  --paper-2: #ece6d5;
+  --card: #fbf9f3;
+  --forest: #22432c;
+  --moss: #4f7d3b;
+  --leaf: #86a646;
+  --sunlit: #b8b24a;
+  --sun: #d7a23e;
+  --ink: #1c2b21;
+  --heading: var(--forest);
+  --ink-muted: #56645a;
+  --accent-text: #3f6a2e;
+  --numeral: var(--moss);
+  --clay: #9a4f1f;
+  --sun-text: #9a6a12;
+  --line: #d3cbb6;
+  --on-forest: #f5f1e6;
+  --on-forest-soft: #dce5d6;
+  --on-forest-muted: #b9c8b4;
+  --focus: #0b5cad;
+  --soil: #8c7358;
+  --soil-dark: #6e5640;
+  --humus: #5a4433;
+  --sand: #eadcc6;
+  --water: #cfe0de;
+  --terracotta: #c98a6b;
+  --tint-leaf: #d6e4c2;
+  --tint-sand: #efe3c2;
+  --woodchip: #b08a5e;
+  --fam-forest-ground: var(--forest);
+  --fam-forest-heading: var(--fam-forest-ground);
+  --fam-forest-text: var(--accent-text);
+  --fam-forest-mid: var(--moss);
+  --fam-forest-tint: var(--tint-leaf);
+  --fam-forest-on-soft: var(--on-forest-soft);
+  --fam-forest-on-muted: var(--on-forest-muted);
+  --fam-forest-line: #415c46;
+  --fam-magpie-ground: #1c2d4d;
+  --fam-magpie-heading: var(--fam-magpie-ground);
+  --fam-magpie-text: #355591;
+  --fam-magpie-mid: #4163a3;
+  --fam-magpie-tint: #ceddf8;
+  --fam-magpie-on-soft: #dbe2f0;
+  --fam-magpie-on-muted: #b7c3d8;
+  --fam-magpie-line: #3a4965;
+  --fam-stream-ground: #054548;
+  --fam-stream-heading: var(--fam-stream-ground);
+  --fam-stream-text: #04686c;
+  --fam-stream-mid: #088187;
+  --fam-stream-tint: #c2e8ea;
+  --fam-stream-on-soft: #d3e6e7;
+  --fam-stream-on-muted: #abc9cb;
+  --fam-stream-line: #335e5f;
+  --fam-loam-ground: #412e1c;
+  --fam-loam-heading: var(--fam-loam-ground);
+  --fam-loam-text: #714e2c;
+  --fam-loam-mid: #885f36;
+  --fam-loam-tint: #eed8c4;
+  --fam-loam-on-soft: #ecdfd5;
+  --fam-loam-on-muted: #d2bfae;
+  --fam-loam-line: #5b4a38;
+  --fam-djulis-ground: #4d242e;
+  --fam-djulis-heading: var(--fam-djulis-ground);
+  --fam-djulis-text: #84354a;
+  --fam-djulis-mid: #923c53;
+  --fam-djulis-tint: #f7d6dc;
+  --fam-djulis-on-soft: #efdde0;
+  --fam-djulis-on-muted: #d6babf;
+  --fam-djulis-line: #674148;
+  --fam-taro-ground: #3f2f50;
+  --fam-taro-heading: var(--fam-taro-ground);
+  --fam-taro-text: #674a85;
+  --fam-taro-mid: #785898;
+  --fam-taro-tint: #e6daf4;
+  --fam-taro-on-soft: #e5dfed;
+  --fam-taro-on-muted: #c7bed3;
+  --fam-taro-line: #594b67;
+  --item-1: var(--fam-forest-mid);
+  --item-1-text: var(--fam-forest-text);
+  --item-1-tint: var(--fam-forest-tint);
+  --item-2: var(--fam-djulis-mid);
+  --item-2-text: var(--fam-djulis-text);
+  --item-2-tint: var(--fam-djulis-tint);
+  --item-3: var(--fam-magpie-mid);
+  --item-3-text: var(--fam-magpie-text);
+  --item-3-tint: var(--fam-magpie-tint);
+  --item-4: var(--fam-stream-mid);
+  --item-4-text: var(--fam-stream-text);
+  --item-4-tint: var(--fam-stream-tint);
+  --item-5: var(--fam-loam-mid);
+  --item-5-text: var(--fam-loam-text);
+  --item-5-tint: var(--fam-loam-tint);
+  --item-6: var(--fam-taro-mid);
+  --item-6-text: var(--fam-taro-text);
+  --item-6-tint: var(--fam-taro-tint);
+  /* type, space, radius, stroke, size, motion */
+  --font-sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-zh: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Inter", sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --slide-pad-top: 112px;
+  --slide-pad-x: 128px;
+  --slide-pad-bottom: 160px;
+  --slide-gap: 40px;
+  --slide-col-gap: 96px;
+  --slide-foot-y: 64px;
+  --measure: 38rem;
+  --wrap: 80rem;
+  --radius-1: 2px;
+  --radius-2: 4px;
+  --radius-3: 6px;
+  --radius-pill: 999px;
+  --stroke-hairline: 1.5px;
+  --stroke-rule: 2px;
+  --stroke-icon: 2.5px;
+  --stroke-figure: 3px;
+  --size-checkbox: 40px;
+  --size-icon: 64px;
+  --size-figure: 220px;
+  --size-logo-foot: 40px;
+  --size-logo-cover: 330px;
+  --duration-fast: 180ms;
+  --duration-base: 420ms;
+  --duration-rise: 700ms;
+  --duration-stagger: 140ms;
+  --ease-soft: cubic-bezier(.2,.7,.2,1);
+  --screen-display-size: 7rem;
+  --screen-display-lh: 1.04;
+  --screen-display-weight: 300;
+  --screen-display-tracking: -0.035em;
+  --screen-h2-size: 4.25rem;
+  --screen-h2-lh: 1.14;
+  --screen-h2-weight: 300;
+  --screen-h2-tracking: -0.022em;
+  --screen-h3-size: 2.1rem;
+  --screen-h3-lh: 1.25;
+  --screen-h3-weight: 500;
+  --screen-h3-tracking: -0.012em;
+  --screen-lead-size: 1.5rem;
+  --screen-lead-lh: 1.5;
+  --screen-lead-weight: 400;
+  --screen-body-size: 1.1875rem;
+  --screen-body-lh: 1.65;
+  --screen-body-weight: 400;
+  --screen-body-zh-size: 1.1875rem;
+  --screen-body-zh-lh: 1.9;
+  --screen-body-zh-weight: 400;
+  --screen-body-zh-tracking: 0.03em;
+  --screen-small-size: 1rem;
+  --screen-small-lh: 1.65;
+  --screen-small-weight: 400;
+  --screen-caption-size: 0.9375rem;
+  --screen-caption-lh: 1.5;
+  --screen-caption-weight: 400;
+  --screen-eyebrow-size: 0.9375rem;
+  --screen-eyebrow-lh: 1.2;
+  --screen-eyebrow-weight: 600;
+  --screen-eyebrow-tracking: 0.16em;
+  --screen-numeral-size: 7.5rem;
+  --screen-numeral-lh: 1;
+  --screen-numeral-weight: 200;
+  --screen-numeral-tracking: -0.04em;
+  /* topic family of the page (Forest unless a .ss-f-* class sets another) */
+  --fam-ground: var(--fam-forest-ground);
+  --fam-heading: var(--fam-forest-heading);
+  --fam-text: var(--fam-forest-text);
+  --fam-mid: var(--fam-forest-mid);
+  --fam-tint: var(--fam-forest-tint);
+  --fam-on-soft: var(--fam-forest-on-soft);
+  --fam-on-muted: var(--fam-forest-on-muted);
+  --fam-line: var(--fam-forest-line);
+}
+
+/* Night theme: follows the system unless the page sets data-theme="light" */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #111a14;
+    --paper-2: #18231b;
+    --card: #1d2a21;
+    --ink: #e9e4d6;
+    --heading: #e9e4d6;
+    --ink-muted: #b9c4b2;
+    --accent-text: #9dc27b;
+    --numeral: #7fae5e;
+    --clay: #e0915f;
+    --sun-text: #e3b45a;
+    --line: #33463a;
+    --focus: #8ec5ff;
+    --fam-forest-heading: var(--heading);
+    --fam-forest-mid: var(--numeral);
+    --fam-forest-tint: #1c2618;
+    --fam-magpie-heading: var(--heading);
+    --fam-magpie-text: #a0bef5;
+    --fam-magpie-mid: #7c9edd;
+    --fam-magpie-tint: #1b2331;
+    --fam-stream-heading: var(--heading);
+    --fam-stream-text: #77cfd4;
+    --fam-stream-mid: #40b1b8;
+    --fam-stream-tint: #0f2729;
+    --fam-loam-heading: var(--heading);
+    --fam-loam-text: #e4b383;
+    --fam-loam-mid: #ca9159;
+    --fam-loam-tint: #2d2013;
+    --fam-djulis-heading: var(--heading);
+    --fam-djulis-text: #eea7b5;
+    --fam-djulis-mid: #d38495;
+    --fam-djulis-tint: #2f1d21;
+    --fam-taro-heading: var(--heading);
+    --fam-taro-text: #cbb0ea;
+    --fam-taro-mid: #ae8ed0;
+    --fam-taro-tint: #261f2e;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #111a14;
+  --paper-2: #18231b;
+  --card: #1d2a21;
+  --ink: #e9e4d6;
+  --heading: #e9e4d6;
+  --ink-muted: #b9c4b2;
+  --accent-text: #9dc27b;
+  --numeral: #7fae5e;
+  --clay: #e0915f;
+  --sun-text: #e3b45a;
+  --line: #33463a;
+  --focus: #8ec5ff;
+  --fam-forest-heading: var(--heading);
+  --fam-forest-mid: var(--numeral);
+  --fam-forest-tint: #1c2618;
+  --fam-magpie-heading: var(--heading);
+  --fam-magpie-text: #a0bef5;
+  --fam-magpie-mid: #7c9edd;
+  --fam-magpie-tint: #1b2331;
+  --fam-stream-heading: var(--heading);
+  --fam-stream-text: #77cfd4;
+  --fam-stream-mid: #40b1b8;
+  --fam-stream-tint: #0f2729;
+  --fam-loam-heading: var(--heading);
+  --fam-loam-text: #e4b383;
+  --fam-loam-mid: #ca9159;
+  --fam-loam-tint: #2d2013;
+  --fam-djulis-heading: var(--heading);
+  --fam-djulis-text: #eea7b5;
+  --fam-djulis-mid: #d38495;
+  --fam-djulis-tint: #2f1d21;
+  --fam-taro-heading: var(--heading);
+  --fam-taro-text: #cbb0ea;
+  --fam-taro-mid: #ae8ed0;
+  --fam-taro-tint: #261f2e;
+}
+
+/* topic families */
+.ss-f-forest { --fam-ground: var(--fam-forest-ground); --fam-heading: var(--fam-forest-heading); --fam-text: var(--fam-forest-text); --fam-mid: var(--fam-forest-mid); --fam-tint: var(--fam-forest-tint); --fam-on-soft: var(--fam-forest-on-soft); --fam-on-muted: var(--fam-forest-on-muted); --fam-line: var(--fam-forest-line); }
+.ss-f-magpie { --fam-ground: var(--fam-magpie-ground); --fam-heading: var(--fam-magpie-heading); --fam-text: var(--fam-magpie-text); --fam-mid: var(--fam-magpie-mid); --fam-tint: var(--fam-magpie-tint); --fam-on-soft: var(--fam-magpie-on-soft); --fam-on-muted: var(--fam-magpie-on-muted); --fam-line: var(--fam-magpie-line); }
+.ss-f-stream { --fam-ground: var(--fam-stream-ground); --fam-heading: var(--fam-stream-heading); --fam-text: var(--fam-stream-text); --fam-mid: var(--fam-stream-mid); --fam-tint: var(--fam-stream-tint); --fam-on-soft: var(--fam-stream-on-soft); --fam-on-muted: var(--fam-stream-on-muted); --fam-line: var(--fam-stream-line); }
+.ss-f-loam { --fam-ground: var(--fam-loam-ground); --fam-heading: var(--fam-loam-heading); --fam-text: var(--fam-loam-text); --fam-mid: var(--fam-loam-mid); --fam-tint: var(--fam-loam-tint); --fam-on-soft: var(--fam-loam-on-soft); --fam-on-muted: var(--fam-loam-on-muted); --fam-line: var(--fam-loam-line); }
+.ss-f-djulis { --fam-ground: var(--fam-djulis-ground); --fam-heading: var(--fam-djulis-heading); --fam-text: var(--fam-djulis-text); --fam-mid: var(--fam-djulis-mid); --fam-tint: var(--fam-djulis-tint); --fam-on-soft: var(--fam-djulis-on-soft); --fam-on-muted: var(--fam-djulis-on-muted); --fam-line: var(--fam-djulis-line); }
+.ss-f-taro { --fam-ground: var(--fam-taro-ground); --fam-heading: var(--fam-taro-heading); --fam-text: var(--fam-taro-text); --fam-mid: var(--fam-taro-mid); --fam-tint: var(--fam-taro-tint); --fam-on-soft: var(--fam-taro-on-soft); --fam-on-muted: var(--fam-taro-on-muted); --fam-line: var(--fam-taro-line); }
+
+/* item colours, in the fixed order */
+.ss-item-1 { --item: var(--item-1); --item-text: var(--item-1-text); --item-tint: var(--item-1-tint); }
+.ss-item-2 { --item: var(--item-2); --item-text: var(--item-2-text); --item-tint: var(--item-2-tint); }
+.ss-item-3 { --item: var(--item-3); --item-text: var(--item-3-text); --item-tint: var(--item-3-tint); }
+.ss-item-4 { --item: var(--item-4); --item-text: var(--item-4-text); --item-tint: var(--item-4-tint); }
+.ss-item-5 { --item: var(--item-5); --item-text: var(--item-5-text); --item-tint: var(--item-5-tint); }
+.ss-item-6 { --item: var(--item-6); --item-text: var(--item-6-text); --item-tint: var(--item-6-tint); }

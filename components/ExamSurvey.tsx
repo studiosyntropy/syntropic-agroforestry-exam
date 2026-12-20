@@ -58,7 +58,7 @@ export const ExamSurvey: React.FC<ExamSurveyProps> = ({ score, studentName, gene
 
   const shown = hover || rating;
   return (
-    <section aria-labelledby={titleId} className="w-full max-w-2xl mx-auto bg-white rounded-2xl border border-stone-200 border-t-[3px] border-t-[#D7A23E] p-6 md:p-8 space-y-5 text-left">
+    <section aria-labelledby={titleId} className="w-full max-w-2xl mx-auto bg-white rounded-2xl border border-stone-200 border-t-[3px] border-t-sun p-6 md:p-8 space-y-5 text-left">
       <div>
         <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-emerald-600">Beta · about one minute</p>
         <h3 id={titleId} className="text-xl font-bold text-emerald-950 serif mt-1">{general ? 'Feedback on the exam' : 'Help improve this exam'}</h3>
@@ -119,7 +119,7 @@ export const ExamSurvey: React.FC<ExamSurveyProps> = ({ score, studentName, gene
       )}
 
       {status === 'error' && (
-        <p role="alert" className="text-sm font-bold text-red-800">
+        <p role="alert" className="text-sm font-bold text-clay">
           Could not send right now.{' '}
           <a
             className="underline"

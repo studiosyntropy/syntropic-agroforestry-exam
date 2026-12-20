@@ -92,32 +92,37 @@ const App: React.FC = () => {
 
   // Render Logic
   return (
-    <div className="min-h-screen bg-[#F5F1E6] text-stone-800 flex flex-col font-sans selection:bg-emerald-200">
+    <div className="min-h-screen bg-paper text-stone-800 flex flex-col font-sans selection:bg-emerald-200">
       
       {/* Header */}
-      <header className="bg-white/80 backdrop-blur-md sticky top-0 z-10 border-b border-stone-200 border-t-[3px] border-t-[#D7A23E]">
-        <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="flex items-center gap-3 text-emerald-900 cursor-pointer min-w-0" onClick={restart}>
-              <img src="./v8-app-icon.png" alt="" width={36} height={36} className="w-9 h-9 rounded-full" />
-              <div className="leading-tight min-w-0">
-                <h1 className="font-bold text-lg tracking-tight serif">{APP_NAME}</h1>
-                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-emerald-600">Studio Syntropy · Taiwan</p>
-              </div>
+      <header className="bg-white/80 backdrop-blur-md sticky top-0 z-10 border-b border-stone-200 border-t-[3px] border-t-sun">
+        <div className="ss-bar-in max-w-4xl mx-auto px-4">
+          <div className="ss-home text-emerald-900">
+            <picture className="ss-mark" onClick={restart}>
+              <source srcSet="/v8-mark-reversed.svg" media="(prefers-color-scheme: dark)" />
+              <img src="/v8-mark-color.svg" alt="" width={36} height={36} />
+            </picture>
+            <span className="ss-sig" onClick={restart}>
+              <span className="ss-sig-zh" lang="zh-Hant">趨合工作室</span>
+              <span className="ss-sig-en">Studio Syntropy</span>
+            </span>
+            <div className="ss-app leading-tight">
+              <h1 className="ss-t font-bold text-lg tracking-tight serif cursor-pointer" onClick={restart}>{APP_NAME}</h1>
+              <p className="ss-k text-[11px] font-bold uppercase tracking-[0.14em] text-emerald-600">Taiwan</p>
+              <button
+                type="button"
+                onClick={() => setFeedbackOpen(true)}
+                title="Beta version: we welcome your feedback"
+                aria-label="Beta version: send feedback"
+                className={`ss-b ${state.status === 'active' ? 'hidden md:inline-flex' : 'inline-flex'} shrink-0 items-center min-h-[24px] px-2.5 rounded-full bg-sun text-onsun text-[11px] font-bold uppercase tracking-[0.1em] hover:bg-emerald-900 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500`}
+              >
+                Beta
+              </button>
             </div>
-            <button
-              type="button"
-              onClick={() => setFeedbackOpen(true)}
-              title="Beta version: we welcome your feedback"
-              aria-label="Beta version: send feedback"
-              className={`${state.status === 'active' ? 'hidden md:inline-flex' : 'inline-flex'} shrink-0 items-center min-h-[24px] px-2.5 rounded-full bg-[#D7A23E] text-[#1D3A26] text-[11px] font-bold uppercase tracking-[0.1em] hover:bg-[#1D3A26] hover:text-[#F5F1E6] transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500`}
-            >
-              Beta
-            </button>
           </div>
           
           {state.status === 'active' && (
-            <div className="w-32 md:w-48">
+            <div className="ss-tools w-32 md:w-48">
               <ProgressBar current={state.currentQuestionIndex + 1} total={state.questions.length} />
             </div>
           )}
