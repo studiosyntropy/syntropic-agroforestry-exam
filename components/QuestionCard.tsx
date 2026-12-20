@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import { Question } from '../types';
 import { Button } from './Button';
 import { FlagQuestion } from './FlagQuestion';
-import { Leaf, CheckCircle, XCircle, BookOpen } from 'lucide-react';
+import { FitsIcon, LookAgainIcon, FITS, NOFIT, WHY } from './FitIcons';
 
 interface QuestionCardProps {
   question: Question;
@@ -25,7 +25,6 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
   onNext,
   isLast
 }) => {
-  const isCorrect = isAnswered && selectedAnswerIndex === question.correctAnswerIndex;
   const shownAt = useMemo(() => Date.now(), [question.id]);
 
   const getOptionStyle = (index: number) => {
@@ -36,11 +35,11 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
     }
 
     if (index === question.correctAnswerIndex) {
-      return "border-green-500 bg-green-50 text-green-900 ring-2 ring-green-500";
+      return "border-moss bg-moss/10 text-stone-900 ring-2 ring-moss";
     }
 
     if (selectedAnswerIndex === index && index !== question.correctAnswerIndex) {
-      return "border-red-400 bg-red-50 text-red-900 ring-1 ring-red-400";
+      return "border-clay bg-clay/10 text-stone-900 ring-1 ring-clay";
     }
 
     return "border-stone-100 opacity-50";
@@ -69,14 +68,18 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               key={idx}
               disabled={isAnswered}
               onClick={() => onAnswer(idx)}
-              className={`w-full text-left p-4 rounded-xl border-2 transition-all duration-200 flex items-center justify-between group ${getOptionStyle(idx)}`}
+              className={`w-full text-left p-4 rounded-xl border-2 transition-all duration-200 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 group ${getOptionStyle(idx)}`}
             >
-              <span className="flex-1 font-medium">{option}</span>
+              <span className="flex-1 min-w-[12rem] font-medium">{option}</span>
               {isAnswered && idx === question.correctAnswerIndex && (
-                <CheckCircle className="w-5 h-5 text-green-600 ml-2" />
+                <span className="shrink-0 inline-flex items-center gap-1.5 text-sm font-bold text-emerald-600">
+                  <FitsIcon className="w-5 h-5" /><span lang="zh-Hant-TW">{FITS.zh}</span> {FITS.en}
+                </span>
               )}
               {isAnswered && selectedAnswerIndex === idx && idx !== question.correctAnswerIndex && (
-                <XCircle className="w-5 h-5 text-red-500 ml-2" />
+                <span className="shrink-0 inline-flex items-center gap-1.5 text-sm font-bold text-clay">
+                  <LookAgainIcon className="w-5 h-5" /><span lang="zh-Hant-TW">{NOFIT.zh}</span> {NOFIT.en}
+                </span>
               )}
             </button>
           ))}
@@ -84,23 +87,13 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
 
         {isAnswered && (
           <div className="mt-8 animate-fade-in">
-            <div className={`p-4 rounded-lg border mb-6 ${isCorrect ? 'bg-emerald-50 border-emerald-100' : 'bg-stone-50 border-stone-200'}`}>
-              <div className="flex items-start gap-3">
-                {isCorrect ? (
-                   <Leaf className="w-5 h-5 text-emerald-600 mt-1 shrink-0" />
-                ) : (
-                   <BookOpen className="w-5 h-5 text-amber-600 mt-1 shrink-0" />
-                )}
-                
-                <div>
-                  <h4 className={`font-bold text-sm mb-1 uppercase ${isCorrect ? 'text-emerald-800' : 'text-stone-800'}`}>
-                    {isCorrect ? "Professor's Praise & Insight" : "Professor's Guidance"}
-                  </h4>
-                  <p className="text-stone-700 leading-relaxed text-sm">
-                    {question.explanation}
-                  </p>
-                </div>
-              </div>
+            <div className="p-4 rounded-lg border mb-6 bg-stone-50 border-stone-200">
+              <h4 className="font-bold text-sm mb-1 uppercase tracking-wide text-stone-800">
+                <span lang="zh-Hant-TW">{WHY.zh}</span> {WHY.en}
+              </h4>
+              <p className="text-stone-700 leading-relaxed text-sm">
+                {question.explanation}
+              </p>
             </div>
             <div className="mb-6">
               <FlagQuestion key={question.id} question={question} selectedAnswerIndex={selectedAnswerIndex} startedAt={shownAt} />

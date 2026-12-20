@@ -3,7 +3,8 @@ import { QuizState } from '../types';
 import { Button } from './Button';
 import { ExamSurvey } from './ExamSurvey';
 import { FlagQuestion } from './FlagQuestion';
-import { RefreshCw, AlertCircle, XCircle, CheckCircle } from 'lucide-react';
+import { RefreshCw, AlertCircle } from 'lucide-react';
+import { FitsIcon, LookAgainIcon, FITS, NOFIT, WHY } from './FitIcons';
 
 interface ResultsViewProps {
   state: QuizState;
@@ -130,34 +131,34 @@ export const ResultsView: React.FC<ResultsViewProps> = ({ state, onRestart }) =>
           const userAnswerIdx = state.answers[idx];
           const isCorrect = userAnswerIdx === q.correctAnswerIndex;
           
-          if (isCorrect) return null; // Only show errors
+          if (isCorrect) return null; // only the answers that didn't fit
 
           return (
-            <div key={q.id} className="p-4 rounded-xl border border-red-100 bg-red-50/30">
+            <div key={q.id} className="p-4 rounded-xl border border-stone-200 bg-stone-50">
               <div className="flex items-start gap-3 mb-3">
                 <span className="bg-stone-200 text-stone-600 text-xs font-bold px-2 py-1 rounded">Q{idx + 1}</span>
                 <h3 className="font-semibold text-stone-800 text-sm md:text-base">{q.questionText}</h3>
               </div>
               
               <div className="space-y-2 ml-1 md:ml-10 text-sm">
-                <div className="flex items-start gap-2 text-red-700 bg-red-100/50 p-2 rounded">
-                  <XCircle className="w-4 h-4 mt-0.5 shrink-0" />
+                <div className="flex items-start gap-2 text-clay bg-clay/10 p-2 rounded">
+                  <LookAgainIcon className="w-4 h-4 mt-0.5 shrink-0" />
                   <div>
-                    <span className="font-bold text-xs uppercase block opacity-70">Your Answer</span>
+                    <span className="font-bold text-xs uppercase block">Your answer · <span lang="zh-Hant-TW">{NOFIT.zh}</span> {NOFIT.en}</span>
                     {q.options[userAnswerIdx]}
                   </div>
                 </div>
                 
-                <div className="flex items-start gap-2 text-emerald-800 bg-emerald-100/50 p-2 rounded">
-                  <CheckCircle className="w-4 h-4 mt-0.5 shrink-0" />
+                <div className="flex items-start gap-2 text-emerald-800 bg-moss/10 p-2 rounded">
+                  <FitsIcon className="w-4 h-4 mt-0.5 shrink-0 text-emerald-600" />
                   <div>
-                    <span className="font-bold text-xs uppercase block opacity-70">Correct Answer</span>
+                    <span className="font-bold text-xs uppercase block"><span lang="zh-Hant-TW">{FITS.zh}</span> {FITS.en}</span>
                     {q.options[q.correctAnswerIndex]}
                   </div>
                 </div>
 
                 <div className="mt-3 text-stone-600 italic border-l-2 border-stone-300 pl-3">
-                  <span className="font-bold text-xs text-stone-400 uppercase mr-2">Professor's Guidance:</span>
+                  <span className="font-bold text-xs text-stone-600 uppercase mr-2"><span lang="zh-Hant-TW">{WHY.zh}</span> {WHY.en}:</span>
                   {q.explanation}
                 </div>
                 <FlagQuestion question={q} selectedAnswerIndex={userAnswerIdx ?? null} startedAt={shownAt} />

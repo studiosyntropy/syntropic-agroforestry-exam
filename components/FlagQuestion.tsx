@@ -7,10 +7,10 @@ import { sendFeedback, feedbackMailto } from '../services/feedback';
 import { APP_NAME, EXAM_VERSION } from '../constants';
 
 const REASONS = [
-  'The marked answer seems wrong',
-  'More than one answer could be right',
+  'The answer marked as fitting does not seem to fit',
+  'More than one answer could fit',
   'The question is unclear',
-  'The explanation is wrong or unclear',
+  'The explanation seems mistaken or unclear',
   'Typo or wording',
   'Something else',
 ];
@@ -80,7 +80,7 @@ export const FlagQuestion: React.FC<FlagQuestionProps> = ({ question, selectedAn
         <textarea
           value={comment}
           onChange={(e) => setComment(e.target.value)}
-          placeholder="For example, what the right answer should be, and a source"
+          placeholder="For example, which answer you think fits, and a source"
           className="mt-1 w-full min-h-[80px] p-3 bg-white border border-stone-300 rounded-lg font-normal focus:ring-2 focus:ring-emerald-500 focus:outline-none"
         />
       </label>
@@ -90,7 +90,7 @@ export const FlagQuestion: React.FC<FlagQuestionProps> = ({ question, selectedAn
           <a
             className="underline"
             href={feedbackMailto(`${APP_NAME} v${EXAM_VERSION}: question ${question.id}`, [
-              `Question ${question.id}: ${question.questionText}`, `Marked answer: ${correct}`, chosen ? `My answer: ${chosen}` : '',
+              `Question ${question.id}: ${question.questionText}`, `Answer marked as fitting: ${correct}`, chosen ? `My answer: ${chosen}` : '',
               `What seems off: ${reasons.join('; ')}`, comment.trim() ? `Comment: ${comment.trim()}` : '',
             ])}
           >

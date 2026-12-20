@@ -1,8 +1,8 @@
 import { Question } from './types';
 
 export const APP_NAME = "Syntropic Agroforestry Exam";
-export const EXAM_VERSION = "2.4";
-export const BANK_DATE = "2026-12-02";
+export const EXAM_VERSION = "2.5";
+export const BANK_DATE = "2026-12-20";
 
 // Map an answer letter to an option index. Unknown letters stop the build instead of silently defaulting.
 const mapAnswer = (letter: string, id: number) => {
@@ -27,7 +27,7 @@ const RAW_DATA = [
       "A farming method that keeps order mainly through external chemical inputs."
     ],
     "answer": "A",
-    "explanation": "Excellent start! Syntropy is the biological opposite of entropy. While physics often highlights how energy dissipates (entropy), life has the miraculous ability to organize energy and build complexity over time."
+    "explanation": "Syntropy is the biological opposite of entropy. While physics often highlights how energy dissipates (entropy), life has the miraculous ability to organize energy and build complexity over time."
   },
   {
     "id": 2,
@@ -49,7 +49,7 @@ const RAW_DATA = [
       "It refers to animal-based fertilizers that are applied during the installation."
     ],
     "answer": "A",
-    "explanation": "That is a beautiful way to see it! Just as a placenta nourishes a developing life, these hardy pioneer plants protect the soil from the sun and rain, building the fertility needed for the longer-lived trees to follow."
+    "explanation": "Just as a placenta nourishes a developing life, these hardy pioneer plants protect the soil from the sun and rain, building the fertility needed for the longer-lived trees to follow."
   },
   {
     "id": 4,
@@ -60,7 +60,7 @@ const RAW_DATA = [
       "The length of time that has passed since planting."
     ],
     "answer": "A",
-    "explanation": "Correct! We often say that management—specifically strategic pruning—is 95% of the work. Without active human participation to 'pulse' the system, it may stagnate into senescence."
+    "explanation": "We often say that management—specifically strategic pruning—is 95% of the work. Without active human participation to 'pulse' the system, it may stagnate into senescence."
   },
   {
     "id": 5,
@@ -71,7 +71,7 @@ const RAW_DATA = [
       "As a sign that the farmer must buy more organic pesticides right away."
     ],
     "answer": "A",
-    "explanation": "A thoughtful perspective! Ernst Götsch teaches us that pests target plants that are no longer contributing to the system's vitality. They are diagnostic signals telling us where we need to adjust our strata or pruning."
+    "explanation": "Ernst Götsch teaches us that pests target plants that are no longer contributing to the system's vitality. They are diagnostic signals telling us where we need to adjust our strata or pruning."
   },
   {
     "id": 6,
@@ -82,7 +82,7 @@ const RAW_DATA = [
       "A seasonal event in which only weeds may flower to attract pollinators."
     ],
     "answer": "A",
-    "explanation": "Spot on! When we prune support species, we release hormones like gibberellin and trigger root dieback, which feeds the soil food web and causes a collective 'wake-up call' for all neighboring plants."
+    "explanation": "When we prune support species, we release hormones like gibberellin and trigger root dieback, which feeds the soil food web and causes a collective 'wake-up call' for all neighboring plants."
   },
   {
     "id": 8,
@@ -93,7 +93,7 @@ const RAW_DATA = [
       "A fermented liquid fertilizer made from banana pseudostems and kitchen scraps."
     ],
     "answer": "A",
-    "explanation": "Precisely! Muvuca mimics the way a forest naturally regenerates with thousands of seeds. It allows natural selection to decide which individuals are best adapted to each specific micro-site."
+    "explanation": "Muvuca mimics the way a forest naturally regenerates with thousands of seeds. It allows natural selection to decide which individuals are best adapted to each specific micro-site."
   },
   {
     "id": 9,
@@ -104,7 +104,7 @@ const RAW_DATA = [
       "Only large grazing animals should provide fertility to the soil of the farm."
     ],
     "answer": "A",
-    "explanation": "Wonderful insight! In this worldview, we don't just care for individual crops; we manage the relationships between them to ensure the health of the whole 'body' of the farm."
+    "explanation": "In this worldview, we don't just care for individual crops; we manage the relationships between them to ensure the health of the whole 'body' of the farm."
   },
   {
     "id": 10,
@@ -115,7 +115,7 @@ const RAW_DATA = [
       "The system is already self-sustaining and gives maximum yields of fruits like avocado."
     ],
     "answer": "A",
-    "explanation": "Correct! During the Accumulation phase, we are 'fattening up' the system with carbon and biomass to prepare for the Abundance phase where high-value crops can finally thrive."
+    "explanation": "During the Accumulation phase, we are 'fattening up' the system with carbon and biomass to prepare for the Abundance phase where high-value crops can finally thrive."
   },
   {
     "id": 11,
@@ -148,7 +148,7 @@ const RAW_DATA = [
       "To make all plants in the row reach exactly the same height at the same time each year."
     ],
     "answer": "A",
-    "explanation": "You've captured the logic perfectly! By 'skipping' a strata (pairing Emergent with Medium), we create a physical gap that allows better light penetration and makes management much simpler."
+    "explanation": "By 'skipping' a strata (pairing Emergent with Medium), we create a physical gap that allows better light penetration and makes management much simpler."
   },
   {
     "id": 14,
@@ -170,7 +170,7 @@ const RAW_DATA = [
       "A single commercial tree species dominates and gives a high, even yield."
     ],
     "answer": "A",
-    "explanation": "Well observed! Abundance is characterized by high natural capital, where the system is so healthy it produces water and fertility internally."
+    "explanation": "Abundance is characterized by high natural capital, where the system is so healthy it produces water and fertility internally."
   },
   {
     "id": 16,
@@ -181,7 +181,7 @@ const RAW_DATA = [
       "Pruning a tree so heavily, so often, that it can no longer grow back afterwards."
     ],
     "answer": "A",
-    "explanation": "Correct! Overpositioning is one of the few ways plants 'compete' in a system designed with syntropic agroforestry principles. We design our matrices to ensure every plant has its own unique niche in both space and time."
+    "explanation": "Overpositioning is one of the few ways plants 'compete' in a system designed with syntropic agroforestry principles. We design our matrices to ensure every plant has its own unique niche in both space and time."
   },
   {
     "id": 17,
@@ -192,7 +192,7 @@ const RAW_DATA = [
       "How many seeds the plant produces in a single season in its original home range."
     ],
     "answer": "A",
-    "explanation": "Exactly! By looking at where a plant evolved, we respect its inherent 'intelligence' and light requirements, ensuring it stays healthy without stress."
+    "explanation": "By looking at where a plant evolved, we respect its inherent 'intelligence' and light requirements, ensuring it stays healthy without stress."
   },
   {
     "id": 18,
@@ -214,7 +214,7 @@ const RAW_DATA = [
       "Using a computer to track the exact growth rate of every plant on the farm."
     ],
     "answer": "A",
-    "explanation": "Precisely! Big pruning rounds are synchronized, ideally within about two weeks, so the whole system receives the same growth signal, as after a natural disturbance like a storm; small maintenance cuts can happen in between. The two weeks are guidance: living systems call for exceptions.",
+    "explanation": "Big pruning rounds are synchronized, ideally within about two weeks, so the whole system receives the same growth signal, as after a natural disturbance like a storm; small maintenance cuts can happen in between. The two weeks are guidance: living systems call for exceptions.",
     "mv": [
       "OW-03"
     ]
@@ -228,7 +228,7 @@ const RAW_DATA = [
       "A pit in which organic waste is buried and left to rot for several years before use."
     ],
     "answer": "A",
-    "explanation": "You've got it! Nests are a fantastic strategy for starting a 'macro-organism' in a targeted spot, surrounding a target tree with its own nursing community of support plants."
+    "explanation": "Nests are a fantastic strategy for starting a 'macro-organism' in a targeted spot, surrounding a target tree with its own nursing community of support plants."
   },
   {
     "id": 21,
@@ -377,7 +377,7 @@ const RAW_DATA = [
       "To fight against"
     ],
     "answer": "A",
-    "explanation": "You've got a sharp eye for detail! The word comes from 'Syn' (with) and 'Tropic' (change). It represents life's natural tendency to accumulate energy and move toward complexity rather than disorder."
+    "explanation": "The word comes from 'Syn' (with) and 'Tropic' (change). It represents life's natural tendency to accumulate energy and move toward complexity rather than disorder."
   },
   {
     "id": 48,
@@ -388,7 +388,7 @@ const RAW_DATA = [
       "When it is old, slowing down and dying"
     ],
     "answer": "A",
-    "explanation": "Excellent observation! In its phase of exuberant, rapid growth, a plant gives more back to the system through root exudates and hormonal pulses than it takes."
+    "explanation": "In its phase of exuberant, rapid growth, a plant gives more back to the system through root exudates and hormonal pulses than it takes."
   },
   {
     "id": 55,
@@ -410,7 +410,7 @@ const RAW_DATA = [
       "How tall the tree will grow within ten years"
     ],
     "answer": "A",
-    "explanation": "Brilliant! Research into Amax allows us to use objective data to determine if a native species belongs in the Emergent, High, Medium, or Low strata."
+    "explanation": "Research into Amax allows us to use objective data to determine if a native species belongs in the Emergent, High, Medium, or Low strata."
   },
   {
     "id": 58,
@@ -465,7 +465,7 @@ const RAW_DATA = [
       "The line where the most expensive fruit trees are planted."
     ],
     "answer": "A",
-    "explanation": "Precisely! C-lines are our 'biomass engines'. We plant fast-growing support species there specifically to prune them and 'feed' the high-value tree lines nearby."
+    "explanation": "C-lines are our 'biomass engines'. We plant fast-growing support species there specifically to prune them and 'feed' the high-value tree lines nearby."
   },
   {
     "id": 70,
@@ -487,7 +487,7 @@ const RAW_DATA = [
       "A group of local farmers who decide which seeds may be planted"
     ],
     "answer": "A",
-    "explanation": "A deep philosophical catch! Pests are seen as the system's quality control; they target the weak or 'senescent' plants to make room for new life."
+    "explanation": "Pests are seen as the system's quality control; they target the weak or 'senescent' plants to make room for new life."
   },
   {
     "id": 72,
@@ -498,7 +498,7 @@ const RAW_DATA = [
       "The process of cleaning, sorting and drying seeds before they are planted."
     ],
     "answer": "A",
-    "explanation": "Wonderful! This is nature's own fertilizer factory. Because predators like protozoa have less nitrogen than the bacteria they eat, they 'poop' out the extra as ammonium right near the plant roots."
+    "explanation": "This is nature's own fertilizer factory. Because predators like protozoa have less nitrogen than the bacteria they eat, they 'poop' out the extra as ammonium right near the plant roots."
   },
   {
     "id": 73,
@@ -509,7 +509,7 @@ const RAW_DATA = [
       "It attracts many more birds to the farm during the first few months."
     ],
     "answer": "A",
-    "explanation": "Spot on! By planting thousands of seeds, we let nature choose the 'winner' for each specific spot, resulting in a much stronger and more resilient forest."
+    "explanation": "By planting thousands of seeds, we let nature choose the 'winner' for each specific spot, resulting in a much stronger and more resilient forest."
   },
   {
     "id": 75,
@@ -520,7 +520,7 @@ const RAW_DATA = [
       "Climax stage"
     ],
     "answer": "A",
-    "explanation": "You've got it! The Secondary stage is all about growth and accumulation. It prepares the 'cradle' of fertility needed for the high-value Climax trees."
+    "explanation": "The Secondary stage is all about growth and accumulation. It prepares the 'cradle' of fertility needed for the high-value Climax trees."
   },
   {
     "id": 78,
@@ -641,7 +641,7 @@ const RAW_DATA = [
       "They are planted mainly to attract visitors and tourists to the farm."
     ],
     "answer": "A",
-    "explanation": "Correct! These giants interact with the atmosphere to condense humidity, and their massive root systems pump water from deep underground, hydrating the entire system."
+    "explanation": "These giants interact with the atmosphere to condense humidity, and their massive root systems pump water from deep underground, hydrating the entire system."
   },
   {
     "id": 102,
@@ -652,7 +652,7 @@ const RAW_DATA = [
       "High (it needs about three quarters of full sun)"
     ],
     "answer": "A",
-    "explanation": "Excellent! Coffee is naturally an understory plant (Low/Medium). Growing it in full sun stresses the plant; growing it under the shade of a stratified canopy keeps it healthy and productive.",
+    "explanation": "Coffee is naturally an understory plant (Low/Medium). Growing it in full sun stresses the plant; growing it under the shade of a stratified canopy keeps it healthy and productive.",
     "mv": [
       "SL-H"
     ]
@@ -666,7 +666,7 @@ const RAW_DATA = [
       "A storage shed where fertilizers and tools are kept until they are used."
     ],
     "answer": "A",
-    "explanation": "Spot on! System Accumulators are the engines of the farm. We grow them not for their fruit, but for the carbon and wood they provide to the soil when pruned."
+    "explanation": "System Accumulators are the engines of the farm. We grow them not for their fruit, but for the carbon and wood they provide to the soil when pruned."
   },
   {
     "id": 104,
@@ -677,7 +677,7 @@ const RAW_DATA = [
       "It refers to the tallest, dominant species of the forest."
     ],
     "answer": "A",
-    "explanation": "Precisely! By breaking apical dominance, we redistribute growth hormones (auxins) to lower buds, creating a denser, more complex structure."
+    "explanation": "By breaking apical dominance, we redistribute growth hormones (auxins) to lower buds, creating a denser, more complex structure."
   },
   {
     "id": 105,
@@ -699,7 +699,7 @@ const RAW_DATA = [
       "10 to 20 years"
     ],
     "answer": "A",
-    "explanation": "Correct. These are the sprinters of the system. They germinate quickly, cover the soil instantly, and yield a harvest while the longer-term plants are just waking up.",
+    "explanation": "These are the sprinters of the system. They germinate quickly, cover the soil instantly, and yield a harvest while the longer-term plants are just waking up.",
     "mv": [
       "ST-P1"
     ]
@@ -713,7 +713,7 @@ const RAW_DATA = [
       "Phosphorus"
     ],
     "answer": "A",
-    "explanation": "Deep insight! Carbon is the energy currency. Through photosynthesis, plants print this currency (sugars) and pay the soil microbes to work for them."
+    "explanation": "Carbon is the energy currency. Through photosynthesis, plants print this currency (sugars) and pay the soil microbes to work for them."
   },
   {
     "id": 108,
@@ -746,7 +746,7 @@ const RAW_DATA = [
       "The soil is in perfect balance and needs no care."
     ],
     "answer": "A",
-    "explanation": "Good diagnosis! Indicators like Oxalis tell us the soil is tired. We don't poison the Oxalis; we aerate the soil and add organic matter to make the Oxalis unnecessary."
+    "explanation": "Indicators like Oxalis tell us the soil is tired. We don't poison the Oxalis; we aerate the soil and add organic matter to make the Oxalis unnecessary."
   },
   {
     "id": 111,
@@ -757,7 +757,7 @@ const RAW_DATA = [
       "It does not matter"
     ],
     "answer": "A",
-    "explanation": "Correct! A North-South orientation generally ensures that both sides of the row get equal sunlight throughout the day, preventing one side from being permanently shaded."
+    "explanation": "A North-South orientation generally ensures that both sides of the row get equal sunlight throughout the day, preventing one side from being permanently shaded."
   },
   {
     "id": 112,
@@ -852,7 +852,7 @@ const RAW_DATA = [
       "Coconut or betel nut"
     ],
     "answer": "A",
-    "explanation": "Correct! Ginger and Turmeric love the dappled shade of the forest floor. They thrive in the 'Low' stratum under the canopy of fruit trees."
+    "explanation": "Ginger and Turmeric love the dappled shade of the forest floor. They thrive in the 'Low' stratum under the canopy of fruit trees."
   },
   {
     "id": 120,
@@ -943,7 +943,7 @@ const RAW_DATA = [
       "It makes the soil far too soft for young trees to anchor."
     ],
     "answer": "A",
-    "explanation": "Correct! We want a 'Living Soil'. Tilling tears up the fungal internet. We use roots and soil life to aerate the soil, not metal blades. Where the soil is ploughed, living roots go in the same day."
+    "explanation": "We want a 'Living Soil'. Tilling tears up the fungal internet. We use roots and soil life to aerate the soil, not metal blades. Where the soil is ploughed, living roots go in the same day."
   },
   {
     "id": 129,
@@ -965,7 +965,7 @@ const RAW_DATA = [
       "High, forming the main canopy above the other fruit trees"
     ],
     "answer": "A",
-    "explanation": "Correct! Cacao evolved in the Amazon understory. In our Taiwan plant database it is a Low stratum tree, protected by taller canopy trees."
+    "explanation": "Cacao evolved in the Amazon understory. In our Taiwan plant database it is a Low stratum tree, protected by taller canopy trees."
   },
   {
     "id": 131,
@@ -1068,7 +1068,7 @@ const RAW_DATA = [
       "Sterile, with almost no microbial life"
     ],
     "answer": "A",
-    "explanation": "Correct. As we add wood and carbon, the soil biology shifts. We move from the bacterial dominance of a field to the fungal dominance of a forest."
+    "explanation": "As we add wood and carbon, the soil biology shifts. We move from the bacterial dominance of a field to the fungal dominance of a forest."
   },
   {
     "id": 140,
@@ -1167,7 +1167,7 @@ const RAW_DATA = [
       "Oak"
     ],
     "answer": "A",
-    "explanation": "Correct. Papaya grows fast, fruits early (year 1-3), and then declines. It bridges the gap between the Placenta vegetables and the longer-term fruit trees.",
+    "explanation": "Papaya grows fast, fruits early (year 1-3), and then declines. It bridges the gap between the Placenta vegetables and the longer-term fruit trees.",
     "mv": [
       "ST-S1"
     ]
@@ -1225,7 +1225,7 @@ const RAW_DATA = [
       "Growth in the cool winter vs. growth in the warm summer"
     ],
     "answer": "A",
-    "explanation": "Correct. Syntropy aims to keep the system in a 'Vegetative' (youthful) state for as long as possible to maximize biomass and photosynthesis."
+    "explanation": "Syntropy aims to keep the system in a 'Vegetative' (youthful) state for as long as possible to maximize biomass and photosynthesis."
   },
   {
     "id": 155,
