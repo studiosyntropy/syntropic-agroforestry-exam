@@ -1,8 +1,8 @@
 import { Question } from './types';
 
 export const APP_NAME = "Syntropic Agroforestry Exam";
-export const EXAM_VERSION = "2.6.1";
-export const BANK_DATE = "2026-12-20";
+export const EXAM_VERSION = "2.6.2";
+export const BANK_DATE = "2026-12-27";
 
 // Map an answer letter to an option index. Unknown letters stop the build instead of silently defaulting.
 const mapAnswer = (letter: string, id: number) => {
@@ -1758,8 +1758,8 @@ const RAW_DATA = [
     "id": 204,
     "question": "How are high- and emergent-stratum support trees such as Formosan alder (Alnus formosana, 臺灣赤楊 táiwān chìyáng) pruned while they grow?",
     "options": [
-      "The canopy is lifted first; they are topped only at the desired height",
-      "They are topped every year from planting on, to keep them below two metres high",
+      "The canopy is lifted first; they are pollarded only at the desired height",
+      "They are pollarded every year from planting on, to keep them below two metres high",
       "They are left unpruned until they reach their full height, and then cut down"
     ],
     "answer": "A",
